@@ -40,7 +40,7 @@
     <meta name="author" content="panadorado" />
     <meta name="theme-color" content="#1a1a1a" />
 
-    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
     <link rel="stylesheet" href="./css/styles.css" />
     <link
       rel="stylesheet"
@@ -50,20 +50,6 @@
     <link rel="alternate" hreflang="en" href="https://n0launcher.meely.com.vn/?lang=en" />
   </head>
   <body class="mc-background">
-    <div class="mc-world" aria-hidden="true">
-      <div class="mc-stars"></div>
-      <div class="mc-moon"></div>
-      <div class="mc-hills"></div>
-      <div class="mc-hills mc-hills-2"></div>
-      <div class="mc-tree t1"></div>
-      <div class="mc-tree t2"></div>
-      <div class="mc-tree t3"></div>
-      <div class="mc-tree t4"></div>
-      <div class="mc-cloud c1"></div>
-      <div class="mc-cloud c2"></div>
-      <div class="mc-cloud c3"></div>
-    </div>
-
     <header class="nav">
       <div class="nav-inner">
         <div class="brand">
@@ -72,21 +58,32 @@
           </span>
           N0Launcher
         </div>
-        <div class="lang-switch" id="langSwitch">
-          <button
-            class="lang-btn"
-            id="langToggle"
-            type="button"
-            aria-haspopup="true"
-            aria-expanded="false"
-            aria-label="Chọn ngôn ngữ"
+        <div class="nav-right">
+          <a
+            class="nav-repo-link"
+            href="https://github.com/panadorado/N0Launcher"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            <span class="lang-icon">🌐</span>
-            <span id="langCurrent">VI</span>
-          </button>
-          <div class="lang-menu" id="langMenu">
-            <button type="button" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</button>
-            <button type="button" class="lang-option" data-lang="en">🇬🇧 English</button>
+            <i class="fa-brands fa-github"></i>
+            <span>panadorado/N0Launcher</span>
+          </a>
+          <div class="lang-switch" id="langSwitch">
+            <button
+              class="lang-btn"
+              id="langToggle"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="Chọn ngôn ngữ"
+            >
+              <span class="lang-icon">🌐</span>
+              <span id="langCurrent">VI</span>
+            </button>
+            <div class="lang-menu" id="langMenu">
+              <button type="button" class="lang-option" data-lang="vi">🇻🇳 Tiếng Việt</button>
+              <button type="button" class="lang-option" data-lang="en">🇬🇧 English</button>
+            </div>
           </div>
         </div>
       </div>
@@ -100,97 +97,191 @@
       <div class="block b5"></div>
       <div class="container">
         <section>
-          <div class="wrap hero-grid">
-            <div>
-              <div class="eyebrow" data-i18n="hero.eyebrow">Những khối vuông kì diệu =^-^=</div>
-              <h1 class="title">N0<span class="hl">Launcher</span></h1>
-              <p class="lede" data-i18n="hero.lede">
-                N0Launcher là trình cài đặt tối giản, giao diện tiếng Việt hoàn toàn — hỗ trợ
-                Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm
-                quản lý mod và resource pack ngay trong app.
-              </p>
-              <div class="btn-row">
-                <a class="mc-btn mc-btn-primary mc-block-btn" id="installLauncher" href="#install"
-                  ><span class="mc-block-icon"></span>
-                  <span data-i18n="cta.downloadLatest">Tải bản mới nhất</span></a
-                >
-                <a class="mc-btn mc-btn-ghost" href="https://github.com/panadorado/N0Launcher"
-                  ><i class="fa-brands fa-github"></i>GitHub Repository</a
-                >
+          <div class="wrap showcase-stack">
+            <!-- Hàng 1: giới thiệu | nút tải + số liệu (khối độc lập) -->
+            <div class="showcase-row showcase-row-top">
+              <div class="showcase-cell cell-intro">
+                <div class="eyebrow" data-i18n="hero.eyebrow">Những khối vuông kì diệu =^-^=</div>
+                <h1 class="title">N0<span class="hl">Launcher</span></h1>
+                <p class="lede" data-i18n="hero.lede">
+                  N0Launcher là trình cài đặt tối giản, giao diện tiếng Việt hoàn toàn — hỗ trợ
+                  Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm
+                  quản lý mod và resource pack ngay trong app.
+                </p>
+              </div>
+
+              <div class="showcase-cell cell-actions">
+                <div class="btn-row">
+                  <a
+                    class="mc-btn mc-btn-primary mc-block-btn"
+                    id="installLauncher"
+                    href="https://github.com/panadorado/N0Launcher/releases/latest"
+                    ><span class="mc-block-icon"></span>
+                    <span data-i18n="cta.downloadLatest">Tải bản mới nhất</span></a
+                  >
+                  <a class="mc-btn mc-btn-ghost" href="https://github.com/panadorado/N0Launcher"
+                    ><i class="fa-brands fa-github"></i>GitHub Repository</a
+                  >
+                </div>
+
+                <div class="stat-badges" aria-label="Thống kê dự án trên GitHub">
+                  <img
+                    class="stat-badge"
+                    loading="lazy"
+                    alt="Phiên bản mới nhất"
+                    src="https://img.shields.io/github/v/release/panadorado/N0Launcher?style=flat-square&label=phi%C3%AAn%20b%E1%BA%A3n&color=c8ff5e&labelColor=15191b"
+                  />
+                  <img
+                    class="stat-badge"
+                    loading="lazy"
+                    alt="Tổng lượt tải"
+                    src="https://img.shields.io/github/downloads/panadorado/N0Launcher/total?style=flat-square&label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=c8ff5e&labelColor=15191b"
+                  />
+                  <img
+                    class="stat-badge"
+                    loading="lazy"
+                    alt="Số sao trên GitHub"
+                    src="https://img.shields.io/github/stars/panadorado/N0Launcher?style=flat-square&label=sao&color=c8ff5e&labelColor=15191b"
+                  />
+                  <img
+                    class="stat-badge"
+                    loading="lazy"
+                    alt="Lượt xem trang"
+                    src="https://hits.sh/n0launcher.meely.com.vn.svg?style=flat-square&label=l%C6%B0%E1%BB%A3t%20xem&color=c8ff5e&labelColor=15191b"
+                  />
+                </div>
+
+                <ul class="loader-row" aria-label="Modloader được hỗ trợ">
+                  <li class="loader-chip lc-vanilla"><span class="dot"></span>Vanilla</li>
+                  <li class="loader-chip lc-forge"><span class="dot"></span>Forge</li>
+                  <li class="loader-chip lc-neoforge"><span class="dot"></span>NeoForge</li>
+                  <li class="loader-chip lc-fabric"><span class="dot"></span>Fabric</li>
+                </ul>
               </div>
             </div>
 
-            <div class="slider-mock">
-              <div class="slider-container">
-                <div class="slides" id="slides">
-                  <!-- Slide 1: Official -->
-                  <div class="slide official">
-                    <img src="./assets/slider/slider-1.png" alt="Official Minecraft Launcher" />
-                    <div class="caption">
-                      <h2 data-i18n="slide1.title">Đăng nhập</h2>
-                      <p data-i18n="slide1.desc">
-                        Cho phép bạn đăng nhập bằng tài khoản Microsoft, Ely.by hoặc Offline. Hỗ trợ
-                        cả Mojang & Microsoft.
-                      </p>
-                    </div>
+            <!-- Hàng 2: slider ảnh | danh sách sub-slide (khối độc lập, id="tour" chỉ khoanh vùng riêng khối này) -->
+            <div class="showcase-row showcase-row-bottom" id="tour">
+              <div class="showcase-cell cell-slider">
+                <div class="tour-viewport">
+                  <div class="tour-chrome">
+                    <span class="chrome-dot"></span>
+                    <span class="chrome-dot"></span>
+                    <span class="chrome-dot"></span>
+                    <span class="chrome-title mono">N0Launcher.exe</span>
                   </div>
-
-                  <!-- Slide 2: Prism -->
-                  <div class="slide prism">
-                    <img src="./assets/slider/slider-2.png" alt="Prism Launcher" />
-                    <div class="caption">
-                      <h2 data-i18n="slide2.title">Giao diện</h2>
-                      <p data-i18n="slide2.desc">
-                        Được lây cảm hứng từ Prism Launcher, N0Launcher có giao diện tối giản, dễ sử
-                        dụng, và hoàn toàn bằng tiếng Việt.
-                      </p>
-                    </div>
+                  <div class="tour-frame" id="tourFrame">
+                    <img
+                      class="tour-img active"
+                      data-index="0"
+                      src="./assets/slider/slider-1.png"
+                      alt="Màn hình đăng nhập N0Launcher"
+                    />
+                    <img
+                      class="tour-img"
+                      data-index="1"
+                      src="./assets/slider/slider-2.png"
+                      alt="Xem và đổi skin trong N0Launcher"
+                    />
+                    <img
+                      class="tour-img"
+                      data-index="2"
+                      src="./assets/slider/slider-3.png"
+                      alt="Giao diện chính N0Launcher"
+                    />
+                    <img
+                      class="tour-img"
+                      data-index="3"
+                      src="./assets/slider/slider-4.png"
+                      alt="Quản lý phiên bản và modloader trong N0Launcher"
+                    />
+                    <img
+                      class="tour-img"
+                      data-index="4"
+                      src="./assets/slider/slider-5.png"
+                      alt="Quản lý mods và resource packs trong N0Launcher"
+                    />
+                    <img
+                      class="tour-img"
+                      data-index="5"
+                      src="./assets/slider/slider-6.png"
+                      alt="Màn hình cài đặt N0Launcher"
+                    />
                   </div>
-
-                  <!-- Slide 3: CurseForge -->
-                  <div class="slide curseforge">
-                    <img src="./assets/slider/slider-3.png" alt="CurseForge App" />
-                    <div class="caption">
-                      <h2 data-i18n="slide3.title">Cấu hình phiên bản</h2>
-                      <p data-i18n="slide3.desc">
-                        Vì được lấy ý tưởng từ Minecraft Launcher, N0Launcher cho phép bạn chọn và
-                        quả lý phiên bản Minecraft, cài đặt mod, resource pack, và các thiết lập
-                        khác ngay trong app.
-                      </p>
-                    </div>
-                  </div>
-
-                  <!-- Slide 4: Modrinth -->
-                  <div class="slide modrinth">
-                    <img src="./assets/slider/slider-4.png" alt="Modrinth App" />
-                    <div class="caption">
-                      <h2 data-i18n="slide4.title">Cài đặt phiên bản modloader</h2>
-                      <p data-i18n="slide4.desc">
-                        Hỗ trợ cài đặt Forge, NeoForge và Fabric, với các phiên bản modloader mới
-                        nhất. Bạn có thể cài đặt modloader ngay trong app mà không cần mở trình cài
-                        đặt riêng.
-                      </p>
-                    </div>
-                  </div>
-
-                  <!-- Slide 5: GDLauncher -->
-                  <div class="slide gdlauncher">
-                    <img src="./assets/slider/slider-5.png" alt="GDLauncher" />
-                    <div class="caption">
-                      <h2 data-i18n="slide5.title">Cài đặt</h2>
-                      <p data-i18n="slide5.desc">
-                        Cho phép bạn chọn thư mục để cài đặt Minecraft, cập nhật phiên launcher, set
-                        ram tự động hoặc tự chọn, tự động đổi nguồn mirror tải game (ưu tiên nguồn
-                        chính thức), và nhiều tính năng khác.
-                      </p>
-                    </div>
-                  </div>
+                  <button class="nav-btn prev" id="tourPrev" aria-label="Ảnh trước">❮</button>
+                  <button class="nav-btn next" id="tourNext" aria-label="Ảnh sau">❯</button>
                 </div>
+              </div>
 
-                <button class="nav-btn prev" onclick="changeSlide(-1)">❮</button>
-                <button class="nav-btn next" onclick="changeSlide(1)">❯</button>
-
-                <div class="dots" id="dots"></div>
+              <div class="showcase-cell cell-sublist">
+                <ul class="tour-list" id="tourList">
+                  <li class="tour-item active c-vanilla" data-index="0" tabindex="0">
+                    <span class="tour-num mono">01</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide1.title">Đăng nhập tài khoản</h3>
+                      <p data-i18n="slide1.desc">
+                        Tùy chọn đăng nhập bằng tài khoản Microsoft, Ely.by hoặc chơi Offline chỉ
+                        với một cái tên.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                  <li class="tour-item c-fabric" data-index="1" tabindex="0">
+                    <span class="tour-num mono">02</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide2.title">Xem &amp; đổi skin</h3>
+                      <p data-i18n="slide2.desc">
+                        Xem trực tiếp skin nhân vật ngay trong launcher. Tài khoản Microsoft có thể
+                        đổi skin bằng cách upload ngay tại chỗ.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                  <li class="tour-item c-accent" data-index="2" tabindex="0">
+                    <span class="tour-num mono">03</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide3.title">Giao diện tối giản</h3>
+                      <p data-i18n="slide3.desc">
+                        Lấy ý tưởng từ Minecraft Launcher chính thức, giao diện N0Launcher gọn gàng,
+                        thân thiện và dễ sử dụng hơn.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                  <li class="tour-item c-neoforge" data-index="3" tabindex="0">
+                    <span class="tour-num mono">04</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide4.title">Phiên bản &amp; Modloader</h3>
+                      <p data-i18n="slide4.desc">
+                        Tùy chọn khởi tạo phiên bản Minecraft, đặc biệt hơn là có thể cài đặt Forge,
+                        NeoForge và Fabric ngay trong launcher.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                  <li class="tour-item c-forge" data-index="4" tabindex="0">
+                    <span class="tour-num mono">05</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide5.title">Quản lý Mods &amp; Resource Packs</h3>
+                      <p data-i18n="slide5.desc">
+                        Bật / tắt từng mod và resource pack theo từng cấu hình một cách tiện lợi,
+                        ngay trong launcher.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                  <li class="tour-item c-cyan" data-index="5" tabindex="0">
+                    <span class="tour-num mono">06</span>
+                    <div class="tour-copy">
+                      <h3 data-i18n="slide6.title">Cài đặt linh hoạt</h3>
+                      <p data-i18n="slide6.desc">
+                        Chọn thư mục tải về, tự động set RAM, tự động cập nhật launcher, và hỗ trợ
+                        đa ngôn ngữ.
+                      </p>
+                    </div>
+                    <span class="tour-progress"><span class="tour-progress-fill"></span></span>
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
@@ -227,12 +318,56 @@
             </div>
           </div>
         </section>
+
+        <section id="faq">
+          <div class="wrap">
+            <div class="sec-head">
+              <div class="eyebrow" data-i18n="faq.eyebrow">Hỏi đáp nhanh</div>
+              <h2 data-i18n="faq.title">Trước khi tải, có thể bạn sẽ hỏi</h2>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary data-i18n="faq.q1.q">N0Launcher có miễn phí không?</summary>
+                <p data-i18n="faq.q1.a">
+                  Hoàn toàn miễn phí và mã nguồn mở. Bạn có thể xem toàn bộ mã nguồn trên GitHub.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.q2.q">Đăng nhập bằng N0Launcher có an toàn không?</summary>
+                <p data-i18n="faq.q2.a">
+                  Có. Token đăng nhập được mã hoá bằng safeStorage của hệ điều hành và chỉ giao tiếp
+                  trực tiếp với máy chủ Microsoft / Ely.by / Mojang, không đi qua máy chủ trung gian
+                  nào khác.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.q3.q">N0Launcher có hỗ trợ cài mod không?</summary>
+                <p data-i18n="faq.q3.a">
+                  Có. N0Launcher hỗ trợ cài đặt Forge, NeoForge và Fabric ngay trong app, kèm quản
+                  lý mod và resource pack theo từng cấu hình.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.q4.q">Tôi có thể đổi skin ở đâu?</summary>
+                <p data-i18n="faq.q4.a">
+                  Tài khoản Microsoft có thể upload skin trực tiếp trong launcher. Tài khoản Ely.by
+                  hiện đổi skin tại ely.by/skins rồi khởi động lại launcher.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
 
     <footer>
       <div class="wrap footer-inner">
-        <p data-i18n="footer.copyright">Copyright © 2026 N0Launcher — Panadorado.</p>
+        <div class="footer-left">
+          <p data-i18n="footer.copyright">Copyright © 2026 N0Launcher — Panadorado.</p>
+          <p class="footer-disclaimer" data-i18n="footer.disclaimer">
+            N0Launcher không phải sản phẩm chính thức của Mojang hay Microsoft.
+          </p>
+        </div>
         <div class="foot-links">
           <a href="https://github.com/panadorado/N0Launcher">GitHub</a>
           <a href="https://github.com/panadorado/N0Launcher/issues" data-i18n="footer.reportBug"

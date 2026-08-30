@@ -11,27 +11,71 @@ var translations = {
     'hero.eyebrow': 'Những khối vuông kì diệu =^-^=',
     'hero.lede':
       'N0Launcher là trình cài đặt tối giản, giao diện tiếng Việt hoàn toàn — hỗ trợ Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm quản lý mod và resource pack ngay trong app.',
+
+    'slide1.title': 'Đăng nhập tài khoản',
+    'slide1.desc':
+      'Tùy chọn đăng nhập bằng tài khoản Microsoft, Ely.by hoặc chơi Offline chỉ với một cái tên.',
+    'slide2.title': 'Xem & đổi skin',
+    'slide2.desc':
+      'Xem trực tiếp skin nhân vật ngay trong launcher. Tài khoản Microsoft có thể đổi skin bằng cách upload ngay tại chỗ.',
+    'slide3.title': 'Giao diện tối giản',
+    'slide3.desc':
+      'Lấy ý tưởng từ Minecraft Launcher chính thức, giao diện N0Launcher gọn gàng, thân thiện và dễ sử dụng hơn.',
+    'slide4.title': 'Phiên bản & Modloader',
+    'slide4.desc':
+      'Tùy chọn khởi tạo phiên bản Minecraft, đặc biệt hơn là có thể cài đặt Forge, NeoForge và Fabric ngay trong launcher.',
+    'slide5.title': 'Quản lý Mods & Resource Packs',
+    'slide5.desc':
+      'Bật / tắt từng mod và resource pack theo từng cấu hình một cách tiện lợi, ngay trong launcher.',
+    'slide6.title': 'Cài đặt linh hoạt',
+    'slide6.desc':
+      'Chọn thư mục tải về, tự động set RAM, tự động cập nhật launcher, và hỗ trợ đa ngôn ngữ.',
+
+    'features.eyebrow': 'Bên trong launcher',
+    'features.title': 'Đầy đủ những gì bạn cần, không hơn không kém',
+    'features.accounts.title': 'Đa tài khoản',
+    'features.accounts.desc':
+      'Thêm và chuyển đổi nhiều tài khoản Microsoft, Ely.by, Offline chỉ với một cú click, avatar luôn đồng bộ.',
+    'features.security.title': 'Bảo mật token',
+    'features.security.desc':
+      'Thông tin đăng nhập được mã hoá bằng safeStorage của hệ điều hành, không lưu dạng văn bản thô.',
+    'features.java.title': 'Tự dò Java',
+    'features.java.desc':
+      'Tự động tìm và tải Java phù hợp cho từng phiên bản, không cần tự cài đặt thủ công.',
+    'features.mirror.title': 'Mirror thông minh',
+    'features.mirror.desc':
+      'Tự động chuyển sang mirror BMCLAPI khi nguồn chính chậm, kèm hỗ trợ proxy riêng.',
+    'features.lang.title': '12 ngôn ngữ',
+    'features.lang.desc':
+      'Toàn bộ giao diện được dịch đầy đủ sang 12 ngôn ngữ, không chỉ riêng tiếng Việt.',
+    'features.update.title': 'Tự động cập nhật',
+    'features.update.desc':
+      'Launcher tự kiểm tra bản mới mỗi lần mở, thông báo ngay khi có bản cập nhật.',
+
     'tech.eyebrow': 'Sử dụng NodeJS - Electron với các packages!',
     'tech.desc': 'Được tổng hợp và xây dựng trên các gói được cộng đồng tin cậy.',
-    'slide1.title': 'Đăng nhập',
-    'slide1.desc':
-      'Cho phép bạn đăng nhập bằng tài khoản Microsoft, Ely.by hoặc Offline. Hỗ trợ cả Mojang & Microsoft.',
-    'slide2.title': 'Giao diện',
-    'slide2.desc':
-      'Được lây cảm hứng từ Prism Launcher, N0Launcher có giao diện tối giản, dễ sử dụng, và hoàn toàn bằng tiếng Việt.',
-    'slide3.title': 'Cấu hình phiên bản',
-    'slide3.desc':
-      'Vì được lấy ý tưởng từ Minecraft Launcher, N0Launcher cho phép bạn chọn và quản lý phiên bản Minecraft, cài đặt mod, resource pack, và các thiết lập khác ngay trong app.',
-    'slide4.title': 'Cài đặt phiên bản modloader',
-    'slide4.desc':
-      'Hỗ trợ cài đặt Forge, NeoForge và Fabric, với các phiên bản modloader mới nhất. Bạn có thể cài đặt modloader ngay trong app mà không cần mở trình cài đặt riêng.',
-    'slide5.title': 'Cài đặt',
-    'slide5.desc':
-      'Cho phép bạn chọn thư mục để cài đặt Minecraft, cập nhật phiên bản launcher, set RAM tự động hoặc tự chọn, tự động đổi nguồn mirror tải game (ưu tiên nguồn chính thức), và nhiều tính năng khác.',
+
+    'faq.eyebrow': 'Hỏi đáp nhanh',
+    'faq.title': 'Trước khi tải, có thể bạn sẽ hỏi',
+    'faq.q1.q': 'N0Launcher có miễn phí không?',
+    'faq.q1.a': 'Hoàn toàn miễn phí và mã nguồn mở. Bạn có thể xem toàn bộ mã nguồn trên GitHub.',
+    'faq.q2.q': 'Đăng nhập bằng N0Launcher có an toàn không?',
+    'faq.q2.a':
+      'Có. Token đăng nhập được mã hoá bằng safeStorage của hệ điều hành và chỉ giao tiếp trực tiếp với máy chủ Microsoft / Ely.by / Mojang, không đi qua máy chủ trung gian nào khác.',
+    'faq.q3.q': 'N0Launcher có hỗ trợ cài mod không?',
+    'faq.q3.a':
+      'Có. N0Launcher hỗ trợ cài đặt Forge, NeoForge và Fabric ngay trong app, kèm quản lý mod và resource pack theo từng cấu hình.',
+    'faq.q4.q': 'Tôi có thể đổi skin ở đâu?',
+    'faq.q4.a':
+      'Tài khoản Microsoft có thể upload skin trực tiếp trong launcher. Tài khoản Ely.by hiện đổi skin tại ely.by/skins rồi khởi động lại launcher.',
+
     'footer.copyright': 'Copyright © 2026 N0Launcher — Panadorado.',
     'footer.reportBug': 'Báo lỗi',
+    'footer.disclaimer': 'N0Launcher không phải sản phẩm chính thức của Mojang hay Microsoft.',
+
     'ach.title': 'ĐÃ MỞ KHÓA',
     'ach.sub': 'Đang khám phá N0Launcher',
+
     'download.checking': 'Đang kiểm tra bản mới...',
     'download.downloading': 'Đang tải {version}...',
     'download.done': 'Đã tải xong!',
@@ -43,27 +87,71 @@ var translations = {
     'hero.eyebrow': 'Magical little cubes =^-^=',
     'hero.lede':
       'N0Launcher is a minimal installer, fully translated to Vietnamese — supporting Vanilla, Forge, NeoForge and Fabric, with Microsoft, Ely.by or Offline login, plus built-in mod and resource pack management.',
-    'tech.eyebrow': 'Built with Node.js & Electron and these packages!',
-    'tech.desc': 'Assembled and built on packages trusted by the community.',
+
     'slide1.title': 'Sign in',
     'slide1.desc':
-      'Sign in with a Microsoft account, Ely.by, or play Offline. Supports both Mojang & Microsoft.',
-    'slide2.title': 'Interface',
+      'Sign in with a Microsoft account, Ely.by, or just play Offline with a name of your choice.',
+    'slide2.title': 'View & change skin',
     'slide2.desc':
-      'Inspired by Prism Launcher, N0Launcher has a minimal, easy-to-use interface, fully in Vietnamese.',
-    'slide3.title': 'Version configuration',
+      'Preview your character skin right inside the launcher. Microsoft accounts can upload a new skin on the spot.',
+    'slide3.title': 'Minimal interface',
     'slide3.desc':
-      'Inspired by the Minecraft Launcher, N0Launcher lets you pick and manage Minecraft versions, install mods, resource packs, and other settings right inside the app.',
-    'slide4.title': 'Install a mod loader',
+      'Inspired by the official Minecraft Launcher, N0Launcher keeps things clean, friendly, and easier to use.',
+    'slide4.title': 'Versions & mod loaders',
     'slide4.desc':
-      'Supports installing Forge, NeoForge and Fabric with the latest loader versions — no need to run a separate installer.',
-    'slide5.title': 'Setup',
+      'Set up any Minecraft version you like, and install Forge, NeoForge or Fabric right inside the launcher.',
+    'slide5.title': 'Mods & resource pack manager',
     'slide5.desc':
-      'Choose where to install Minecraft, update the launcher itself, set RAM automatically or manually, auto-switch download mirrors (official source first), and more.',
+      'Toggle individual mods and resource packs per profile, conveniently, without leaving the launcher.',
+    'slide6.title': 'Flexible settings',
+    'slide6.desc':
+      'Pick a download folder, set RAM automatically, auto-update the launcher, and switch between languages.',
+
+    'features.eyebrow': 'Inside the launcher',
+    'features.title': 'Everything you need, nothing you don\u2019t',
+    'features.accounts.title': 'Multi-account',
+    'features.accounts.desc':
+      'Add and switch between Microsoft, Ely.by and Offline accounts in one click, avatars always in sync.',
+    'features.security.title': 'Token security',
+    'features.security.desc':
+      'Credentials are encrypted with the OS-level safeStorage API, never stored as plain text.',
+    'features.java.title': 'Java auto-detect',
+    'features.java.desc':
+      'Automatically finds and downloads a compatible Java runtime for each version, no manual setup needed.',
+    'features.mirror.title': 'Smart mirrors',
+    'features.mirror.desc':
+      'Automatically falls back to the BMCLAPI mirror when the official source is slow, with optional proxy support.',
+    'features.lang.title': '12 languages',
+    'features.lang.desc':
+      'The entire interface is fully translated into 12 languages, not just Vietnamese.',
+    'features.update.title': 'Auto-update',
+    'features.update.desc':
+      'The launcher checks for new releases on every launch and notifies you the moment one is out.',
+
+    'tech.eyebrow': 'Built with Node.js & Electron and these packages!',
+    'tech.desc': 'Assembled and built on packages trusted by the community.',
+
+    'faq.eyebrow': 'Quick FAQ',
+    'faq.title': 'Before you download, you might be asking',
+    'faq.q1.q': 'Is N0Launcher free?',
+    'faq.q1.a': 'Completely free and open source. You can browse the full source code on GitHub.',
+    'faq.q2.q': 'Is signing in through N0Launcher safe?',
+    'faq.q2.a':
+      'Yes. Login tokens are encrypted with the OS-level safeStorage API and only talk directly to Microsoft / Ely.by / Mojang servers \u2014 no third-party server in between.',
+    'faq.q3.q': 'Does N0Launcher support mods?',
+    'faq.q3.a':
+      'Yes. N0Launcher can install Forge, NeoForge and Fabric right inside the app, plus manage mods and resource packs per profile.',
+    'faq.q4.q': 'Where can I change my skin?',
+    'faq.q4.a':
+      'Microsoft accounts can upload a skin directly in the launcher. Ely.by accounts currently change their skin at ely.by/skins, then restart the launcher.',
+
     'footer.copyright': 'Copyright © 2026 N0Launcher — Panadorado.',
     'footer.reportBug': 'Report a bug',
+    'footer.disclaimer': 'N0Launcher is not an official Mojang or Microsoft product.',
+
     'ach.title': 'ACHIEVEMENT UNLOCKED',
     'ach.sub': 'Exploring N0Launcher',
+
     'download.checking': 'Checking for the latest release...',
     'download.downloading': 'Downloading {version}...',
     'download.done': 'Download complete!',

@@ -46,21 +46,33 @@ function pickAssetForOS(assets, os, version) {
 }
 
 const btn = document.getElementById('installLauncher');
+const btnLabel = btn?.querySelector('[data-i18n="cta.downloadLatest"]');
+
+// Lấy chuỗi đã dịch theo ngôn ngữ hiện tại (rơi về tiếng Việt nếu chưa xác định được)
+function t(key, vars) {
+  const lang = window.n0CurrentLang || 'vi';
+  const dict = window.n0Translations?.[lang] || window.n0Translations?.vi || {};
+  let text = dict[key] || key;
+  if (vars) {
+    Object.keys(vars).forEach((k) => {
+      text = text.replace(`{${k}}`, vars[k]);
+    });
+  }
+  return text;
+}
 
 // 3. Hàm chính: tải bản mới nhất
 async function downloadLatestLauncher() {
-  const originalHTML = btn?.innerHTML; // lưu lại HTML gốc
+  const originalText = btnLabel?.textContent; // lưu lại chữ gốc (icon khối giữ nguyên, không đụng vào)
 
   try {
     if (btn) {
-      btn.disabled = true;
-      btn.textContent = 'Đang kiểm tra phiên bản...';
+      btn.style.pointerEvents = 'none';
+      btn.style.opacity = '0.75';
     }
+    if (btnLabel) btnLabel.textContent = t('download.checking');
 
     const res = await fetch('https://api.github.com/repos/panadorado/N0Launcher/releases/latest', {
-      headers: {
-        'User-Agent': 'Minecraft-Launcher',
-      },
       signal: AbortSignal.timeout(15000),
     });
 
@@ -75,7 +87,7 @@ async function downloadLatestLauncher() {
       throw new Error('Không tìm thấy file cài đặt phù hợp với hệ điều hành của bạn');
     }
 
-    if (btn) btn.textContent = `Đang tải ${asset.name}...`;
+    if (btnLabel) btnLabel.textContent = t('download.downloading', { version: asset.name });
 
     // Cách tải ổn định: tạo thẻ <a> và click
     const a = document.createElement('a');
@@ -88,20 +100,22 @@ async function downloadLatestLauncher() {
     a.click();
     a.remove();
 
-    if (btn) btn.textContent = 'Đã bắt đầu tải!';
+    if (btnLabel) btnLabel.textContent = t('download.done');
   } catch (err) {
     console.error('[N0Launcher] Tải bản mới nhất thất bại:', err);
 
     if (err.name === 'AbortError') return;
 
+    if (btnLabel) btnLabel.textContent = t('download.error');
+
     // Fallback
     window.open('https://github.com/panadorado/N0Launcher/releases/latest', '_blank');
   } finally {
     if (btn) {
-      btn.disabled = false;
       setTimeout(() => {
-        // Khôi phục lại HTML gốc của nút
-        btn.innerHTML = originalHTML || 'Tải bản mới nhất';
+        btn.style.pointerEvents = '';
+        btn.style.opacity = '';
+        if (btnLabel) btnLabel.textContent = originalText || t('cta.downloadLatest');
       }, 2000);
     }
   }
