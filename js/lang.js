@@ -6,11 +6,40 @@
 
 var translations = {
   vi: {
+    'nav.skip': 'Bỏ qua đến nội dung',
+    'nav.label': 'Điều hướng chính',
+    'nav.language': 'Chọn ngôn ngữ',
+    'nav.features': 'Tính năng',
+    'nav.tour': 'Giao diện',
+    'nav.tech': 'Công nghệ',
+    'nav.faq': 'Hỏi đáp',
+    'hero.title1': 'Thế giới của bạn.',
+    'hero.title2': 'Cách chơi của bạn.',
+    'stats.version': 'Phiên bản mới nhất',
+    'stats.downloads': 'Lượt tải bộ cài',
+    'stats.platform': 'Nền tảng',
+    'loaders.label': 'Modloader được hỗ trợ',
+    'tour.eyebrow': 'Giao diện',
+    'tour.title': 'Nhìn trước khi tải',
+    'tour.note': 'Ảnh chụp từ N0Launcher với dữ liệu minh hoạ.',
+    'tour.prev': 'Ảnh trước',
+    'tour.next': 'Ảnh sau',
+    'tech.title': 'Công nghệ',
+    'cta.title': 'Sẵn sàng vào game?',
+    'cta.sub': 'Miễn phí và mã nguồn mở.',
+    'alt.login': 'Màn hình đăng nhập N0Launcher',
+    'alt.account': 'Xem và đổi skin trong N0Launcher',
+    'alt.home': 'Giao diện chính N0Launcher',
+    'alt.versions': 'Quản lý phiên bản và modloader trong N0Launcher',
+    'alt.mods': 'Quản lý mods và resource packs trong N0Launcher',
+    'alt.settings': 'Màn hình cài đặt N0Launcher',
+    'meta.title': 'N0Launcher - Launcher Minecraft tiếng Việt | Tải miễn phí Windows',
+    'meta.desc': 'Tải N0Launcher - Minecraft Launcher tối giản, giao diện tiếng Việt hoàn toàn. Hỗ trợ Vanilla, Forge, NeoForge, Fabric. Đăng nhập Microsoft, Ely.by hoặc Offline.',
     'cta.download': 'Tải xuống',
     'cta.downloadLatest': 'Tải bản mới nhất',
     'hero.eyebrow': 'Những khối vuông kì diệu =^-^=',
     'hero.lede':
-      'N0Launcher là trình cài đặt tối giản, giao diện tiếng Việt hoàn toàn — hỗ trợ Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm quản lý mod và resource pack ngay trong app.',
+      'N0Launcher là trình cài đặt tối giản, giao diện 12 ngôn ngữ (có tiếng Việt) — hỗ trợ Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm quản lý mod và resource pack ngay trong app.',
 
     'slide1.title': 'Đăng nhập tài khoản',
     'slide1.desc':
@@ -73,20 +102,46 @@ var translations = {
     'footer.reportBug': 'Báo lỗi',
     'footer.disclaimer': 'N0Launcher không phải sản phẩm chính thức của Mojang hay Microsoft.',
 
-    'ach.title': 'ĐÃ MỞ KHÓA',
-    'ach.sub': 'Đang khám phá N0Launcher',
-
     'download.checking': 'Đang kiểm tra bản mới...',
     'download.downloading': 'Đang tải {version}...',
     'download.done': 'Đã tải xong!',
     'download.error': 'Lỗi, mở trang Releases',
   },
   en: {
+    'nav.skip': 'Skip to content',
+    'nav.label': 'Main navigation',
+    'nav.language': 'Choose language',
+    'nav.features': 'Features',
+    'nav.tour': 'Screenshots',
+    'nav.tech': 'Technology',
+    'nav.faq': 'FAQ',
+    'hero.title1': 'Your world.',
+    'hero.title2': 'Your way to play.',
+    'stats.version': 'Latest version',
+    'stats.downloads': 'Installer downloads',
+    'stats.platform': 'Platforms',
+    'loaders.label': 'Supported mod loaders',
+    'tour.eyebrow': 'Screenshots',
+    'tour.title': 'Look before you download',
+    'tour.note': 'Screenshots of N0Launcher with sample data.',
+    'tour.prev': 'Previous image',
+    'tour.next': 'Next image',
+    'tech.title': 'Technology',
+    'cta.title': 'Ready to play?',
+    'cta.sub': 'Free and open source.',
+    'alt.login': 'N0Launcher sign-in screen',
+    'alt.account': 'Viewing and changing a skin in N0Launcher',
+    'alt.home': 'N0Launcher home screen',
+    'alt.versions': 'Managing versions and mod loaders in N0Launcher',
+    'alt.mods': 'Managing mods and resource packs in N0Launcher',
+    'alt.settings': 'N0Launcher settings screen',
+    'meta.title': 'N0Launcher - Minecraft Launcher | Free download for Windows',
+    'meta.desc': 'Download N0Launcher, a minimal Minecraft launcher with Vanilla, Forge, NeoForge and Fabric support and Microsoft, Ely.by or Offline sign-in.',
     'cta.download': 'Download',
     'cta.downloadLatest': 'Download Latest',
     'hero.eyebrow': 'Magical little cubes =^-^=',
     'hero.lede':
-      'N0Launcher is a minimal installer, fully translated to Vietnamese — supporting Vanilla, Forge, NeoForge and Fabric, with Microsoft, Ely.by or Offline login, plus built-in mod and resource pack management.',
+      'N0Launcher is a minimal launcher available in 12 languages — supporting Vanilla, Forge, NeoForge and Fabric, with Microsoft, Ely.by or Offline login, plus built-in mod and resource pack management.',
 
     'slide1.title': 'Sign in',
     'slide1.desc':
@@ -149,9 +204,6 @@ var translations = {
     'footer.reportBug': 'Report a bug',
     'footer.disclaimer': 'N0Launcher is not an official Mojang or Microsoft product.',
 
-    'ach.title': 'ACHIEVEMENT UNLOCKED',
-    'ach.sub': 'Exploring N0Launcher',
-
     'download.checking': 'Checking for the latest release...',
     'download.downloading': 'Downloading {version}...',
     'download.done': 'Download complete!',
@@ -162,14 +214,59 @@ var translations = {
 // Cho download.js dùng chung từ điển (tránh lặp chuỗi ở 2 nơi)
 window.n0Translations = translations;
 
+// vi và en nằm sẵn ở trên; ngôn ngữ khác nạp từ js/i18n/ khi cần.
+var SUPPORTED = ['vi', 'en', 'zh', 'ja', 'ko', 'th', 'id', 'fr', 'de', 'es', 'pt', 'ru'];
+var requestedLang = null;
+
+function setLanguage(lang) {
+  if (SUPPORTED.indexOf(lang) === -1) lang = 'en';
+  requestedLang = lang;
+  if (translations[lang]) return applyLanguage(lang);
+
+  var script = document.createElement('script');
+  script.src = './js/i18n/' + lang + '.js';
+  script.onload = function () {
+    // Người dùng có thể đã chọn ngôn ngữ khác trong lúc chờ tải.
+    if (requestedLang === lang) applyLanguage(lang);
+  };
+  script.onerror = function () {
+    script.remove();
+    if (requestedLang === lang) applyLanguage('en');
+  };
+  document.head.appendChild(script);
+}
+
+function detectLanguage() {
+  var list = navigator.languages || [navigator.language || ''];
+  for (var i = 0; i < list.length; i++) {
+    var code = String(list[i]).toLowerCase().split('-')[0];
+    if (SUPPORTED.indexOf(code) !== -1) return code;
+  }
+  return 'en';
+}
+
 function applyLanguage(lang) {
-  if (!translations[lang]) lang = 'vi';
+  if (!translations[lang]) return;
 
   document.querySelectorAll('[data-i18n]').forEach(function (el) {
     var key = el.getAttribute('data-i18n');
     var text = translations[lang][key];
     if (text !== undefined) el.textContent = text;
   });
+
+  [
+    ['data-i18n-alt', 'alt'],
+    ['data-i18n-aria', 'aria-label'],
+  ].forEach(function (pair) {
+    document.querySelectorAll('[' + pair[0] + ']').forEach(function (el) {
+      var value = translations[lang][el.getAttribute(pair[0])];
+      if (value !== undefined) el.setAttribute(pair[1], value);
+    });
+  });
+
+  document.title = translations[lang]['meta.title'];
+  var description = document.querySelector('meta[name="description"]');
+  if (description) description.setAttribute('content', translations[lang]['meta.desc']);
 
   document.documentElement.setAttribute('lang', lang);
 
@@ -181,13 +278,14 @@ function applyLanguage(lang) {
   });
 
   window.n0CurrentLang = lang;
+  document.dispatchEvent(new CustomEvent('n0:lang'));
   try {
     localStorage.setItem('n0launcher-lang', lang);
   } catch (e) {
     /* localStorage có thể bị chặn (chế độ ẩn danh khắt khe) — bỏ qua, không chặn trải nghiệm */
   }
 }
-window.applyLanguage = applyLanguage;
+window.setLanguage = setLanguage;
 
 (function initLangSwitcher() {
   var toggle = document.getElementById('langToggle');
@@ -208,7 +306,7 @@ window.applyLanguage = applyLanguage;
 
   menu.querySelectorAll('.lang-option').forEach(function (opt) {
     opt.addEventListener('click', function () {
-      applyLanguage(opt.getAttribute('data-lang'));
+      setLanguage(opt.getAttribute('data-lang'));
       closeMenu();
     });
   });
@@ -228,8 +326,8 @@ window.applyLanguage = applyLanguage;
   } catch (e) {
     /* bỏ qua */
   }
-  if (!saved) {
-    saved = (navigator.language || 'vi').toLowerCase().indexOf('en') === 0 ? 'en' : 'vi';
-  }
-  applyLanguage(saved);
+  // Liên kết hreflang (?lang=en) được ưu tiên hơn lựa chọn đã lưu.
+  var fromUrl = new URLSearchParams(window.location.search).get('lang');
+  if (SUPPORTED.indexOf(fromUrl) !== -1) saved = fromUrl;
+  setLanguage(saved || detectLanguage());
 })();

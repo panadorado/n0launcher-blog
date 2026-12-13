@@ -73,15 +73,8 @@
   items.forEach(function (item) {
     var select = function () {
       goTo(Number(item.dataset.index));
-      startAutoplay();
     };
     item.addEventListener('click', select);
-    item.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        select();
-      }
-    });
   });
 
   if (prevBtn) {
@@ -100,6 +93,12 @@
   // Tạm dừng tự chạy khi rê chuột vào, tiếp tục khi rời đi
   tour.addEventListener('mouseenter', stopAutoplay);
   tour.addEventListener('mouseleave', startAutoplay);
+
+  // Người dùng bàn phím đang ở trong tour thì không tự chuyển ảnh.
+  tour.addEventListener('focusin', stopAutoplay);
+  tour.addEventListener('focusout', function (e) {
+    if (!tour.contains(e.relatedTarget)) startAutoplay();
+  });
 
   // Hỗ trợ phím mũi tên khi tour đang được focus
   tour.addEventListener('keydown', function (e) {

@@ -1,0 +1,18 @@
+/* Design tokens của Emerald Glass — cùng bảng màu và kiểu khối với N0Launcher Desktop. */
+:root {
+  color-scheme: dark;
+  --bg: #0a161a;
+  --panel: #11262a;
+  --panel-raised: #16292c;
+  --line: #29413f;
+  --green: #42e39f;
+  --green-hover: #8af5c3;
+  --on-green: #08251a;
+  --muted: #9bb4b5;
+  --text: #edf7f5;
+  --edge: #050b0c;
+  --bevel: inset 2px 2px 0 rgba(255, 255, 255, 0.09), inset -2px -2px 0 rgba(0, 0, 0, 0.4);
+  --bevel-btn: inset 2px 2px 0 rgba(255, 255, 255, 0.22), inset -2px -3px 0 rgba(0, 0, 0, 0.35);
+  --font: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
