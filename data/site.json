@@ -308,7 +308,7 @@
     {
       "icon": "lang",
       "title": {
-        "vi": "ngôn ngữ",
+        "vi": "Ngôn ngữ",
         "en": "languages",
         "zh": "种语言",
         "ja": "言語対応",
@@ -339,8 +339,8 @@
     {
       "icon": "update",
       "title": {
-        "vi": "Tự động cập nhật",
-        "en": "Auto-update",
+        "vi": "Cập nhật",
+        "en": "Auto update",
         "zh": "自动更新",
         "ja": "自動アップデート",
         "ko": "자동 업데이트",
@@ -1040,7 +1040,7 @@
       "ru": "Скриншоты"
     },
     "tour.title": {
-      "vi": "Xem trước qua N0Launcher",
+      "vi": "Preview qua N0Launcher",
       "en": "Preview through N0Launcher",
       "zh": "通过 N0Launcher 预览",
       "ja": "N0Launcherでプレビュー",
