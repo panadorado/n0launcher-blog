@@ -72,7 +72,7 @@ async function downloadLatestLauncher() {
     }
     if (btnLabel) btnLabel.textContent = t('download.checking');
 
-    const res = await fetch('https://api.github.com/repos/panadorado/N0Launcher/releases/latest', {
+    const res = await fetch(window.n0Site.api + '/latest', {
       signal: AbortSignal.timeout(15000),
     });
 
@@ -109,7 +109,7 @@ async function downloadLatestLauncher() {
     if (btnLabel) btnLabel.textContent = t('download.error');
 
     // Fallback
-    window.open('https://github.com/panadorado/N0Launcher/releases/latest', '_blank');
+    window.open(window.n0Site.site.repo + '/releases/latest', '_blank');
   } finally {
     if (btn) {
       setTimeout(() => {

@@ -1,0 +1,1421 @@
+{
+  "site": {
+    "url": "https://n0launcher.meely.com.vn/",
+    "repo": "https://github.com/panadorado/N0Launcher",
+    "author": {
+      "name": "Panadorado",
+      "url": "https://github.com/panadorado"
+    },
+    "defaultLang": "vi",
+    "ogImage": "assets/og-image.png",
+    "name": "N0Launcher",
+    "operatingSystem": "Windows, Linux",
+    "category": "GameApplication",
+    "platforms": [
+      { "name": "", "icon": "assets/icons/windows.svg" },
+      { "name": "", "icon": "assets/icons/linux.svg" }
+    ],
+    "featureList": [
+      "Minecraft Java: bản chính thức và snapshot",
+      "Cài đặt Vanilla, Forge, NeoForge, Fabric",
+      "Duyệt Modrinth, cài mod, resource pack và modpack .mrpack",
+      "Bật/tắt mod và resource pack theo từng cấu hình",
+      "Đăng nhập Microsoft, Ely.by hoặc Offline, nhiều tài khoản",
+      "Tự tìm và tải Java phù hợp",
+      "Mirror dự phòng và proxy khi tải",
+      "Kiểm tra cập nhật launcher",
+      "Giao diện 12 ngôn ngữ"
+    ]
+  },
+  "languages": [
+    {
+      "code": "vi",
+      "label": "Tiếng Việt",
+      "locale": "vi_VN"
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "locale": "en_US"
+    },
+    {
+      "code": "zh",
+      "label": "中文",
+      "locale": "zh_CN"
+    },
+    {
+      "code": "ja",
+      "label": "日本語",
+      "locale": "ja_JP"
+    },
+    {
+      "code": "ko",
+      "label": "한국어",
+      "locale": "ko_KR"
+    },
+    {
+      "code": "th",
+      "label": "ไทย",
+      "locale": "th_TH"
+    },
+    {
+      "code": "id",
+      "label": "Bahasa Indonesia",
+      "locale": "id_ID"
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "locale": "fr_FR"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch",
+      "locale": "de_DE"
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "locale": "es_ES"
+    },
+    {
+      "code": "pt",
+      "label": "Português",
+      "locale": "pt_BR"
+    },
+    {
+      "code": "ru",
+      "label": "Русский",
+      "locale": "ru_RU"
+    }
+  ],
+  "pages": [
+    {
+      "path": "",
+      "changefreq": "weekly",
+      "priority": "1.0"
+    }
+  ],
+  "nav": [
+    {
+      "href": "#features",
+      "label": {
+        "vi": "Tính năng",
+        "en": "Features",
+        "zh": "功能",
+        "ja": "機能",
+        "ko": "기능",
+        "th": "คุณสมบัติ",
+        "id": "Fitur",
+        "fr": "Fonctions",
+        "de": "Funktionen",
+        "es": "Funciones",
+        "pt": "Recursos",
+        "ru": "Возможности"
+      }
+    },
+    {
+      "href": "#tour",
+      "label": {
+        "vi": "Giao diện",
+        "en": "Screenshots",
+        "zh": "界面截图",
+        "ja": "スクリーンショット",
+        "ko": "스크린샷",
+        "th": "ภาพหน้าจอ",
+        "id": "Tangkapan layar",
+        "fr": "Captures",
+        "de": "Screenshots",
+        "es": "Capturas",
+        "pt": "Capturas",
+        "ru": "Скриншоты"
+      }
+    },
+    {
+      "href": "#tech",
+      "label": {
+        "vi": "Công nghệ",
+        "en": "Technology",
+        "zh": "技术",
+        "ja": "技術",
+        "ko": "기술",
+        "th": "เทคโนโลยี",
+        "id": "Teknologi",
+        "fr": "Technologie",
+        "de": "Technik",
+        "es": "Tecnología",
+        "pt": "Tecnologia",
+        "ru": "Технологии"
+      }
+    },
+    {
+      "href": "#faq",
+      "label": {
+        "vi": "Hỏi đáp",
+        "en": "FAQ",
+        "zh": "常见问题",
+        "ja": "よくある質問",
+        "ko": "자주 묻는 질문",
+        "th": "คำถามที่พบบ่อย",
+        "id": "FAQ",
+        "fr": "FAQ",
+        "de": "FAQ",
+        "es": "Preguntas",
+        "pt": "Perguntas",
+        "ru": "Вопросы"
+      }
+    },
+    {
+      "href": "repo",
+      "label": "GitHub"
+    }
+  ],
+  "hero": {
+    "image": "assets/screens/home.webp",
+    "imageSmall": "assets/screens/home-960.webp"
+  },
+  "loaders": [
+    "Vanilla",
+    "Forge",
+    "NeoForge",
+    "Fabric"
+  ],
+  "features": [
+    {
+      "icon": "users",
+      "title": {
+        "vi": "Tài khoản",
+        "en": "Accounts",
+        "zh": "账户",
+        "ja": "アカウント",
+        "ko": "계정",
+        "th": "บัญชี",
+        "id": "Akun",
+        "fr": "Comptes",
+        "de": "Konten",
+        "es": "Cuentas",
+        "pt": "Contas",
+        "ru": "Аккаунты"
+      },
+      "desc": {
+        "vi": "Thêm và chuyển đổi nhiều tài khoản Microsoft, Ely.by, Offline chỉ với một cú click, avatar luôn đồng bộ.",
+        "en": "Add and switch between Microsoft, Ely.by and Offline accounts in one click, avatars always in sync.",
+        "zh": "一键添加并切换 Microsoft、Ely.by 和离线账号，头像始终同步。",
+        "ja": "Microsoft、Ely.by、オフラインのアカウントをワンクリックで追加・切り替え。アバターも常に同期。",
+        "ko": "Microsoft, Ely.by, 오프라인 계정을 클릭 한 번으로 추가하고 전환하며 아바타도 항상 동기화됩니다.",
+        "th": "เพิ่มและสลับบัญชี Microsoft, Ely.by และออฟไลน์ได้ในคลิกเดียว อวตารตรงกันเสมอ",
+        "id": "Tambah dan ganti akun Microsoft, Ely.by dan Offline dengan satu klik, avatar selalu sinkron.",
+        "fr": "Ajoutez et changez de compte Microsoft, Ely.by ou hors ligne en un clic, avatars toujours synchronisés.",
+        "de": "Microsoft-, Ely.by- und Offline-Konten mit einem Klick wechseln, Avatare stets synchron.",
+        "es": "Añade y cambia entre cuentas Microsoft, Ely.by y Offline con un clic, avatares sincronizados.",
+        "pt": "Adicione e alterne contas Microsoft, Ely.by e Offline com um clique, avatares sempre sincronizados.",
+        "ru": "Добавляйте и переключайте аккаунты Microsoft, Ely.by и офлайн в один клик, аватары синхронизированы."
+      }
+    },
+    {
+      "icon": "shield",
+      "title": {
+        "vi": "Bảo mật",
+        "en": "Security",
+        "zh": "安全",
+        "ja": "セキュリティ",
+        "ko": "보안",
+        "th": "ความปลอดภัย",
+        "id": "Keamanan",
+        "fr": "Sécurité",
+        "de": "Sicherheit",
+        "es": "Seguridad",
+        "pt": "Segurança",
+        "ru": "Безопасность"
+      },
+      "desc": {
+        "vi": "Thông tin đăng nhập được lưu dưới dạng mã hóa bằng safeStorage của hệ điều hành và nằm dưới user local, không bao giờ lưu dưới dạng văn bản thuần.",
+        "en": "Login credentials are encrypted with the operating system's safeStorage and stored under the user local, never in plain text.",
+        "zh": "登录凭据使用操作系统的 safeStorage 加密，并存储在用户本地，绝不以明文形式保存。",
+        "ja": "ログイン情報はOSのsafeStorageで暗号化され、ユーザーのローカルに保存されます。平文では保存されません。",
+        "ko": "로그인 자격 증명은 운영 체제의 safeStorage로 암호화되어 사용자 로컬에 저장되며, 평문으로는 절대 저장되지 않습니다.",
+        "th": "ข้อมูลเข้าสู่ระบบถูกเข้ารหัสด้วย safeStorage ของระบบปฏิบัติการและเก็บไว้ในเครื่องผู้ใช้ ไม่เคยเก็บเป็นข้อความธรรมดา",
+        "id": "Kredensial login dienkripsi dengan safeStorage sistem operasi dan disimpan di lokal pengguna, tidak pernah dalam teks biasa.",
+        "fr": "Les identifiants de connexion sont cryptés avec le safeStorage du système d'exploitation et stockés localement, jamais en texte clair.",
+        "de": "Anmeldeinformationen werden mit dem safeStorage des Betriebssystems verschlüsselt und lokal gespeichert, niemals im Klartext.",
+        "es": "Las credenciales de inicio de sesión se cifran con el safeStorage del sistema operativo y se almacenan localmente, nunca en texto plano.",
+        "pt": "As credenciais de login são criptografadas com o safeStorage do sistema operacional e armazenadas localmente, nunca em texto simples.",
+        "ru": "Учетные данные для входа шифруются с помощью safeStorage операционной системы и хранятся локально, никогда в открытом виде."
+      }
+    },
+    {
+      "icon": "java",
+      "title": {
+        "vi": "Java",
+        "en": "Java",
+        "zh": "Java",
+        "ja": "Java",
+        "ko": "Java",
+        "th": "Java",
+        "id": "Java",
+        "fr": "Java",
+        "de": "Java",
+        "es": "Java",
+        "pt": "Java",
+        "ru": "Java"
+      },
+      "desc": {
+        "vi": "Tự động tìm và tải Java phù hợp cho từng phiên bản, không cần tự cài đặt thủ công.",
+        "en": "Automatically finds and downloads a compatible Java runtime for each version, no manual setup needed.",
+        "zh": "自动查找并下载各版本所需的 Java，无需手动安装。",
+        "ja": "各バージョンに合うJavaを自動で検出・ダウンロード。手動設定は不要です。",
+        "ko": "버전에 맞는 Java를 자동으로 찾아 내려받습니다. 직접 설치할 필요가 없습니다.",
+        "th": "ค้นหาและดาวน์โหลด Java ที่เหมาะกับแต่ละเวอร์ชันให้เอง ไม่ต้องติดตั้งเอง",
+        "id": "Mencari dan mengunduh Java yang cocok untuk tiap versi, tanpa pengaturan manual.",
+        "fr": "Trouve et télécharge le Java adapté à chaque version, sans configuration manuelle.",
+        "de": "Findet und lädt das passende Java für jede Version, ganz ohne Handarbeit.",
+        "es": "Encuentra y descarga el Java adecuado para cada versión, sin configurar nada.",
+        "pt": "Encontra e baixa o Java certo para cada versão, sem configuração manual.",
+        "ru": "Сам находит и скачивает нужную Java для каждой версии."
+      }
+    },
+    {
+      "icon": "mirror",
+      "title": {
+        "vi": "Mirror thông minh",
+        "en": "Smart mirrors",
+        "zh": "智能镜像",
+        "ja": "スマートミラー",
+        "ko": "스마트 미러",
+        "th": "มิเรอร์อัจฉริยะ",
+        "id": "Mirror pintar",
+        "fr": "Miroirs intelligents",
+        "de": "Intelligente Spiegel",
+        "es": "Espejos inteligentes",
+        "pt": "Espelhos inteligentes",
+        "ru": "Умные зеркала"
+      },
+      "desc": {
+        "vi": "Tự động chuyển sang mirror BMCLAPI khi nguồn chính chậm, kèm hỗ trợ proxy riêng.",
+        "en": "Automatically falls back to the BMCLAPI mirror when the official source is slow, with optional proxy support.",
+        "zh": "官方源较慢时自动切换到 BMCLAPI 镜像，也支持自定义代理。",
+        "ja": "公式サーバーが遅いときはBMCLAPIミラーに自動で切り替え。プロキシにも対応。",
+        "ko": "공식 서버가 느리면 BMCLAPI 미러로 자동 전환하며 프록시도 지원합니다.",
+        "th": "สลับไปใช้มิเรอร์ BMCLAPI อัตโนมัติเมื่อแหล่งหลักช้า และรองรับพร็อกซี",
+        "id": "Otomatis beralih ke mirror BMCLAPI saat sumber resmi lambat, dengan dukungan proxy.",
+        "fr": "Bascule vers le miroir BMCLAPI quand la source officielle est lente, proxy pris en charge.",
+        "de": "Wechselt zum BMCLAPI-Spiegel, wenn die offizielle Quelle langsam ist, Proxy möglich.",
+        "es": "Cambia al espejo BMCLAPI cuando la fuente oficial va lenta, con soporte de proxy.",
+        "pt": "Muda para o espelho BMCLAPI quando a fonte oficial está lenta, com suporte a proxy.",
+        "ru": "Переключается на зеркало BMCLAPI, когда основной источник медленный; есть поддержка прокси."
+      }
+    },
+    {
+      "icon": "lang",
+      "title": {
+        "vi": "ngôn ngữ",
+        "en": "languages",
+        "zh": "种语言",
+        "ja": "言語対応",
+        "ko": "개 언어",
+        "th": "ภาษา",
+        "id": "bahasa",
+        "fr": "langues",
+        "de": "Sprachen",
+        "es": "idiomas",
+        "pt": "idiomas",
+        "ru": "языков"
+      },
+      "desc": {
+        "vi": "Toàn bộ giao diện được dịch đầy đủ sang 12 ngôn ngữ, không chỉ riêng tiếng Việt.",
+        "en": "The entire interface is fully translated into 12 languages, not just Vietnamese.",
+        "zh": "整个界面完整翻译为 12 种语言。",
+        "ja": "画面全体が12言語に完全翻訳されています。",
+        "ko": "전체 화면이 12개 언어로 완전히 번역되어 있습니다.",
+        "th": "แปลหน้าจอทั้งหมดครบถ้วน 12 ภาษา",
+        "id": "Seluruh antarmuka diterjemahkan penuh ke 12 bahasa.",
+        "fr": "Toute l’interface est entièrement traduite en 12 langues.",
+        "de": "Die gesamte Oberfläche ist vollständig in 12 Sprachen übersetzt.",
+        "es": "Toda la interfaz está traducida por completo a 12 idiomas.",
+        "pt": "Toda a interface está totalmente traduzida em 12 idiomas.",
+        "ru": "Весь интерфейс полностью переведён на 12 языков."
+      }
+    },
+    {
+      "icon": "update",
+      "title": {
+        "vi": "Tự động cập nhật",
+        "en": "Auto-update",
+        "zh": "自动更新",
+        "ja": "自動アップデート",
+        "ko": "자동 업데이트",
+        "th": "อัปเดตอัตโนมัติ",
+        "id": "Pembaruan otomatis",
+        "fr": "Mise à jour automatique",
+        "de": "Automatische Updates",
+        "es": "Actualización automática",
+        "pt": "Atualização automática",
+        "ru": "Автообновление"
+      },
+      "desc": {
+        "vi": "Launcher tự kiểm tra bản mới mỗi lần mở, thông báo ngay khi có bản cập nhật.",
+        "en": "The launcher checks for new releases on every launch and notifies you the moment one is out.",
+        "zh": "启动器每次启动时检查新版本，一有更新立即通知。",
+        "ja": "起動するたびに新しいリリースを確認し、公開されるとすぐに通知します。",
+        "ko": "실행할 때마다 새 릴리스를 확인하고 나오는 즉시 알려 줍니다.",
+        "th": "ตรวจหาเวอร์ชันใหม่ทุกครั้งที่เปิด และแจ้งเตือนทันที",
+        "id": "Launcher memeriksa rilis baru setiap dibuka dan langsung memberi tahu.",
+        "fr": "Le launcher vérifie les nouvelles versions à chaque lancement et vous prévient aussitôt.",
+        "de": "Der Launcher prüft bei jedem Start auf neue Versionen und meldet sie sofort.",
+        "es": "El launcher busca nuevas versiones en cada inicio y avisa al instante.",
+        "pt": "O launcher procura novas versões a cada abertura e avisa na hora.",
+        "ru": "Лаунчер проверяет новые версии при каждом запуске и сразу сообщает."
+      }
+    }
+  ],
+  "tour": [
+    {
+      "image": "assets/screens/login.webp",
+      "alt": {
+        "vi": "Màn hình đăng nhập N0Launcher",
+        "en": "N0Launcher sign-in screen",
+        "zh": "N0Launcher 登录界面",
+        "ja": "N0Launcherのサインイン画面",
+        "ko": "N0Launcher 로그인 화면",
+        "th": "หน้าจอเข้าสู่ระบบของ N0Launcher",
+        "id": "Layar masuk N0Launcher",
+        "fr": "Écran de connexion de N0Launcher",
+        "de": "Anmeldebildschirm von N0Launcher",
+        "es": "Pantalla de inicio de sesión de N0Launcher",
+        "pt": "Tela de login do N0Launcher",
+        "ru": "Экран входа N0Launcher"
+      },
+      "title": {
+        "vi": "Đăng nhập tài khoản",
+        "en": "Sign in",
+        "zh": "登录账号",
+        "ja": "サインイン",
+        "ko": "로그인",
+        "th": "เข้าสู่ระบบ",
+        "id": "Masuk",
+        "fr": "Connexion",
+        "de": "Anmelden",
+        "es": "Iniciar sesión",
+        "pt": "Entrar",
+        "ru": "Вход"
+      },
+      "desc": {
+        "vi": "Tùy chọn đăng nhập bằng tài khoản Microsoft, Ely.by hoặc chơi Offline chỉ với một cái tên.",
+        "en": "Sign in with a Microsoft account, Ely.by, or just play Offline with a name of your choice.",
+        "zh": "使用 Microsoft 账号、Ely.by 登录，或只填一个名字即可离线游玩。",
+        "ja": "MicrosoftアカウントやEly.byでサインイン、または名前を入力するだけでオフラインプレイ。",
+        "ko": "Microsoft 계정이나 Ely.by로 로그인하거나, 이름만 입력해 오프라인으로 플레이하세요.",
+        "th": "เข้าสู่ระบบด้วยบัญชี Microsoft หรือ Ely.by หรือเล่นออฟไลน์ด้วยชื่อที่คุณเลือก",
+        "id": "Masuk dengan akun Microsoft, Ely.by, atau main Offline dengan nama pilihanmu.",
+        "fr": "Connectez-vous avec un compte Microsoft ou Ely.by, ou jouez hors ligne avec le nom de votre choix.",
+        "de": "Melde dich mit Microsoft oder Ely.by an oder spiele offline mit einem Namen deiner Wahl.",
+        "es": "Entra con tu cuenta Microsoft o Ely.by, o juega Offline con el nombre que quieras.",
+        "pt": "Entre com uma conta Microsoft ou Ely.by, ou jogue Offline com o nome que quiser.",
+        "ru": "Войдите через Microsoft или Ely.by либо играйте офлайн под любым именем."
+      }
+    },
+    {
+      "image": "assets/screens/account.webp",
+      "alt": {
+        "vi": "Xem và đổi skin trong N0Launcher",
+        "en": "Viewing and changing a skin in N0Launcher",
+        "zh": "在 N0Launcher 中查看和更换皮肤",
+        "ja": "N0Launcherでのスキンの確認と変更",
+        "ko": "N0Launcher에서 스킨 보기 및 변경",
+        "th": "ดูและเปลี่ยนสกินใน N0Launcher",
+        "id": "Melihat dan mengganti skin di N0Launcher",
+        "fr": "Affichage et changement de skin dans N0Launcher",
+        "de": "Skin ansehen und ändern in N0Launcher",
+        "es": "Ver y cambiar la skin en N0Launcher",
+        "pt": "Ver e trocar a skin no N0Launcher",
+        "ru": "Просмотр и смена скина в N0Launcher"
+      },
+      "title": {
+        "vi": "Xem & đổi skin",
+        "en": "View & change skin",
+        "zh": "查看和更换皮肤",
+        "ja": "スキンの確認と変更",
+        "ko": "스킨 보기와 변경",
+        "th": "ดูและเปลี่ยนสกิน",
+        "id": "Lihat & ganti skin",
+        "fr": "Voir et changer de skin",
+        "de": "Skin ansehen und ändern",
+        "es": "Ver y cambiar skin",
+        "pt": "Ver e trocar skin",
+        "ru": "Просмотр и смена скина"
+      },
+      "desc": {
+        "vi": "Xem trực tiếp skin nhân vật ngay trong launcher. Tài khoản Microsoft có thể đổi skin bằng cách upload ngay tại chỗ.",
+        "en": "Preview your character skin right inside the launcher. Microsoft accounts can upload a new skin on the spot.",
+        "zh": "直接在启动器中预览角色皮肤。Microsoft 账号可当场上传新皮肤。",
+        "ja": "ランチャー内でキャラクターのスキンをプレビュー。Microsoftアカウントはその場で新しいスキンをアップロードできます。",
+        "ko": "런처 안에서 캐릭터 스킨을 미리 보세요. Microsoft 계정은 바로 새 스킨을 업로드할 수 있습니다.",
+        "th": "ดูตัวอย่างสกินตัวละครได้ในลันเชอร์ บัญชี Microsoft อัปโหลดสกินใหม่ได้ทันที",
+        "id": "Pratinjau skin karakter langsung di launcher. Akun Microsoft bisa mengunggah skin baru saat itu juga.",
+        "fr": "Prévisualisez votre skin dans le launcher. Les comptes Microsoft peuvent en importer un nouveau sur place.",
+        "de": "Sieh deinen Skin direkt im Launcher. Microsoft-Konten können sofort einen neuen hochladen.",
+        "es": "Previsualiza tu skin en el launcher. Las cuentas Microsoft pueden subir una nueva al momento.",
+        "pt": "Veja sua skin dentro do launcher. Contas Microsoft podem enviar uma nova na hora.",
+        "ru": "Смотрите скин персонажа прямо в лаунчере. Аккаунты Microsoft могут сразу загрузить новый."
+      }
+    },
+    {
+      "image": "assets/screens/home.webp",
+      "alt": {
+        "vi": "Giao diện chính N0Launcher",
+        "en": "N0Launcher home screen",
+        "zh": "N0Launcher 主界面",
+        "ja": "N0Launcherのホーム画面",
+        "ko": "N0Launcher 홈 화면",
+        "th": "หน้าหลักของ N0Launcher",
+        "id": "Layar beranda N0Launcher",
+        "fr": "Écran d’accueil de N0Launcher",
+        "de": "Startseite von N0Launcher",
+        "es": "Pantalla principal de N0Launcher",
+        "pt": "Tela inicial do N0Launcher",
+        "ru": "Главный экран N0Launcher"
+      },
+      "title": {
+        "vi": "Giao diện tối giản",
+        "en": "Minimal interface",
+        "zh": "简洁界面",
+        "ja": "シンプルな画面",
+        "ko": "간결한 화면",
+        "th": "หน้าตาเรียบง่าย",
+        "id": "Antarmuka minimalis",
+        "fr": "Interface épurée",
+        "de": "Schlichte Oberfläche",
+        "es": "Interfaz sencilla",
+        "pt": "Interface enxuta",
+        "ru": "Простой интерфейс"
+      },
+      "desc": {
+        "vi": "Lấy ý tưởng từ Minecraft Launcher chính thức, giao diện N0Launcher gọn gàng, thân thiện và dễ sử dụng hơn.",
+        "en": "Inspired by the official Minecraft Launcher, N0Launcher keeps things clean, friendly, and easier to use.",
+        "zh": "灵感来自官方 Minecraft 启动器，界面整洁、友好、易用。",
+        "ja": "公式Minecraftランチャーを参考にした、すっきりして使いやすいデザインです。",
+        "ko": "공식 Minecraft 런처에서 영감을 받아 깔끔하고 친숙하며 쓰기 쉽습니다.",
+        "th": "ได้แรงบันดาลใจจาก Minecraft Launcher ทางการ สะอาดตา เป็นมิตร และใช้ง่าย",
+        "id": "Terinspirasi Minecraft Launcher resmi: rapi, ramah, dan mudah digunakan.",
+        "fr": "Inspirée du Minecraft Launcher officiel : claire, accueillante et facile à utiliser.",
+        "de": "Vom offiziellen Minecraft Launcher inspiriert: aufgeräumt, freundlich und einfach.",
+        "es": "Inspirada en el Minecraft Launcher oficial: limpia, amable y fácil de usar.",
+        "pt": "Inspirada no Minecraft Launcher oficial: limpa, amigável e fácil de usar.",
+        "ru": "Вдохновлён официальным Minecraft Launcher: чистый, понятный и удобный."
+      }
+    },
+    {
+      "image": "assets/screens/versions.webp",
+      "alt": {
+        "vi": "Quản lý phiên bản và modloader trong N0Launcher",
+        "en": "Managing versions and mod loaders in N0Launcher",
+        "zh": "在 N0Launcher 中管理版本和模组加载器",
+        "ja": "N0Launcherでのバージョンとローダーの管理",
+        "ko": "N0Launcher의 버전 및 모드 로더 관리",
+        "th": "จัดการเวอร์ชันและม็อดโหลดเดอร์ใน N0Launcher",
+        "id": "Mengelola versi dan mod loader di N0Launcher",
+        "fr": "Gestion des versions et mod loaders dans N0Launcher",
+        "de": "Versionen und Mod-Loader in N0Launcher verwalten",
+        "es": "Gestión de versiones y mod loaders en N0Launcher",
+        "pt": "Gerenciamento de versões e mod loaders no N0Launcher",
+        "ru": "Управление версиями и загрузчиками в N0Launcher"
+      },
+      "title": {
+        "vi": "Phiên bản & Modloader",
+        "en": "Versions & mod loaders",
+        "zh": "版本与模组加载器",
+        "ja": "バージョンとModローダー",
+        "ko": "버전과 모드 로더",
+        "th": "เวอร์ชันและม็อดโหลดเดอร์",
+        "id": "Versi & mod loader",
+        "fr": "Versions et mod loaders",
+        "de": "Versionen und Mod-Loader",
+        "es": "Versiones y mod loaders",
+        "pt": "Versões e mod loaders",
+        "ru": "Версии и загрузчики модов"
+      },
+      "desc": {
+        "vi": "Tùy chọn khởi tạo phiên bản Minecraft, đặc biệt hơn là có thể cài đặt Forge, NeoForge và Fabric ngay trong launcher.",
+        "en": "Set up any Minecraft version you like, and install Forge, NeoForge or Fabric right inside the launcher.",
+        "zh": "创建任意 Minecraft 版本，并直接在启动器中安装 Forge、NeoForge 或 Fabric。",
+        "ja": "好きなMinecraftバージョンを作成し、Forge、NeoForge、Fabricをランチャー内でインストール。",
+        "ko": "원하는 Minecraft 버전을 만들고 런처에서 Forge, NeoForge, Fabric을 설치하세요.",
+        "th": "สร้าง Minecraft เวอร์ชันที่ต้องการ และติดตั้ง Forge, NeoForge หรือ Fabric ได้ในลันเชอร์",
+        "id": "Buat versi Minecraft apa pun, lalu pasang Forge, NeoForge atau Fabric langsung di launcher.",
+        "fr": "Créez la version de Minecraft voulue et installez Forge, NeoForge ou Fabric depuis le launcher.",
+        "de": "Lege jede Minecraft-Version an und installiere Forge, NeoForge oder Fabric direkt im Launcher.",
+        "es": "Crea cualquier versión de Minecraft e instala Forge, NeoForge o Fabric desde el launcher.",
+        "pt": "Crie qualquer versão do Minecraft e instale Forge, NeoForge ou Fabric pelo launcher.",
+        "ru": "Создавайте любую версию Minecraft и ставьте Forge, NeoForge или Fabric из лаунчера."
+      }
+    },
+    {
+      "image": "assets/screens/mods.webp",
+      "alt": {
+        "vi": "Quản lý mods và resource packs trong N0Launcher",
+        "en": "Managing mods and resource packs in N0Launcher",
+        "zh": "在 N0Launcher 中管理模组和资源包",
+        "ja": "N0LauncherでのModとリソースパックの管理",
+        "ko": "N0Launcher의 모드 및 리소스 팩 관리",
+        "th": "จัดการม็อดและรีซอร์สแพ็กใน N0Launcher",
+        "id": "Mengelola mod dan resource pack di N0Launcher",
+        "fr": "Gestion des mods et packs de ressources dans N0Launcher",
+        "de": "Mods und Ressourcenpakete in N0Launcher verwalten",
+        "es": "Gestión de mods y paquetes de recursos en N0Launcher",
+        "pt": "Gerenciamento de mods e pacotes de recursos no N0Launcher",
+        "ru": "Управление модами и ресурспаками в N0Launcher"
+      },
+      "title": {
+        "vi": "Quản lý Mods & Resource Packs",
+        "en": "Mods & resource pack manager",
+        "zh": "模组与资源包管理",
+        "ja": "Modとリソースパック管理",
+        "ko": "모드와 리소스 팩 관리",
+        "th": "จัดการม็อดและรีซอร์สแพ็ก",
+        "id": "Pengelola mod & resource pack",
+        "fr": "Mods et packs de ressources",
+        "de": "Mods und Ressourcenpakete",
+        "es": "Gestor de mods y recursos",
+        "pt": "Gerenciador de mods e recursos",
+        "ru": "Моды и ресурспаки"
+      },
+      "desc": {
+        "vi": "Bật / tắt từng mod và resource pack theo từng cấu hình một cách tiện lợi, ngay trong launcher.",
+        "en": "Toggle individual mods and resource packs per profile, conveniently, without leaving the launcher.",
+        "zh": "按配置单独启用或停用模组和资源包，无需离开启动器。",
+        "ja": "構成ごとにModやリソースパックを個別にオン・オフできます。",
+        "ko": "구성별로 모드와 리소스 팩을 하나씩 켜고 끌 수 있습니다.",
+        "th": "เปิดหรือปิดม็อดและรีซอร์สแพ็กทีละรายการแยกตามโปรไฟล์",
+        "id": "Aktifkan atau matikan mod dan resource pack per profil tanpa keluar dari launcher.",
+        "fr": "Activez ou désactivez chaque mod et pack par profil, sans quitter le launcher.",
+        "de": "Schalte Mods und Pakete pro Profil einzeln ein oder aus.",
+        "es": "Activa o desactiva mods y paquetes por perfil sin salir del launcher.",
+        "pt": "Ative ou desative mods e pacotes por perfil sem sair do launcher.",
+        "ru": "Включайте и отключайте моды и паки по отдельности для каждого профиля."
+      }
+    },
+    {
+      "image": "assets/screens/settings.webp",
+      "alt": {
+        "vi": "Màn hình cài đặt N0Launcher",
+        "en": "N0Launcher settings screen",
+        "zh": "N0Launcher 设置界面",
+        "ja": "N0Launcherの設定画面",
+        "ko": "N0Launcher 설정 화면",
+        "th": "หน้าจอตั้งค่าของ N0Launcher",
+        "id": "Layar pengaturan N0Launcher",
+        "fr": "Écran des paramètres de N0Launcher",
+        "de": "Einstellungen von N0Launcher",
+        "es": "Pantalla de ajustes de N0Launcher",
+        "pt": "Tela de configurações do N0Launcher",
+        "ru": "Экран настроек N0Launcher"
+      },
+      "title": {
+        "vi": "Cài đặt linh hoạt",
+        "en": "Flexible settings",
+        "zh": "灵活的设置",
+        "ja": "柔軟な設定",
+        "ko": "유연한 설정",
+        "th": "ตั้งค่าได้ยืดหยุ่น",
+        "id": "Pengaturan fleksibel",
+        "fr": "Réglages flexibles",
+        "de": "Flexible Einstellungen",
+        "es": "Ajustes flexibles",
+        "pt": "Configurações flexíveis",
+        "ru": "Гибкие настройки"
+      },
+      "desc": {
+        "vi": "Chọn thư mục tải về, tự động set RAM, tự động cập nhật launcher, và hỗ trợ đa ngôn ngữ.",
+        "en": "Pick a download folder, set RAM automatically, auto-update the launcher, and switch between languages.",
+        "zh": "选择下载目录、自动分配内存、自动更新启动器，并可切换语言。",
+        "ja": "保存先の選択、メモリの自動設定、ランチャーの自動更新、言語の切り替えに対応。",
+        "ko": "다운로드 폴더 선택, RAM 자동 설정, 런처 자동 업데이트, 언어 전환을 지원합니다.",
+        "th": "เลือกโฟลเดอร์ดาวน์โหลด ตั้ง RAM อัตโนมัติ อัปเดตลันเชอร์อัตโนมัติ และสลับภาษาได้",
+        "id": "Pilih folder unduhan, atur RAM otomatis, perbarui launcher otomatis, dan ganti bahasa.",
+        "fr": "Dossier de téléchargement, RAM automatique, mise à jour du launcher et choix de la langue.",
+        "de": "Download-Ordner, automatischer RAM, automatische Updates und Sprachwahl.",
+        "es": "Carpeta de descarga, RAM automática, actualización del launcher y cambio de idioma.",
+        "pt": "Pasta de download, RAM automática, atualização do launcher e troca de idioma.",
+        "ru": "Папка загрузки, автоматический объём ОЗУ, автообновление и выбор языка."
+      }
+    }
+  ],
+  "tech": [
+    {
+      "name": "Electron",
+      "url": "https://www.electronjs.org/"
+    },
+    {
+      "name": "Node.js",
+      "url": "https://nodejs.org/"
+    },
+    {
+      "name": "Vite",
+      "url": "https://vitejs.dev/"
+    },
+    {
+      "name": "@xmcl/core",
+      "url": "https://www.npmjs.com/package/@xmcl/core"
+    },
+    {
+      "name": "@xmcl/installer",
+      "url": "https://www.npmjs.com/package/@xmcl/installer"
+    },
+    {
+      "name": "@xmcl/task",
+      "url": "https://www.npmjs.com/package/@xmcl/task"
+    },
+    {
+      "name": "@xmcl/mod-parser",
+      "url": "https://www.npmjs.com/package/@xmcl/mod-parser"
+    },
+    {
+      "name": "@xmcl/resourcepack",
+      "url": "https://www.npmjs.com/package/@xmcl/resourcepack"
+    },
+    {
+      "name": "msmc",
+      "url": "https://www.npmjs.com/package/msmc"
+    },
+    {
+      "name": "undici",
+      "url": "https://www.npmjs.com/package/undici"
+    },
+    {
+      "name": "electron-builder",
+      "url": "https://www.electron.build/"
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "vi": "N0Launcher có miễn phí không?",
+        "en": "Is N0Launcher free?",
+        "zh": "N0Launcher 免费吗？",
+        "ja": "N0Launcherは無料ですか？",
+        "ko": "N0Launcher는 무료인가요?",
+        "th": "N0Launcher ฟรีหรือไม่",
+        "id": "Apakah N0Launcher gratis?",
+        "fr": "N0Launcher est-il gratuit ?",
+        "de": "Ist N0Launcher kostenlos?",
+        "es": "¿N0Launcher es gratis?",
+        "pt": "O N0Launcher é gratuito?",
+        "ru": "N0Launcher бесплатный?"
+      },
+      "a": {
+        "vi": "Hoàn toàn miễn phí và mã nguồn mở. Bạn có thể xem toàn bộ mã nguồn trên GitHub.",
+        "en": "Completely free and open source. You can browse the full source code on GitHub.",
+        "zh": "完全免费且开源。你可以在 GitHub 上查看全部源代码。",
+        "ja": "完全無料のオープンソースです。ソースコードはすべてGitHubで確認できます。",
+        "ko": "완전 무료 오픈 소스입니다. 전체 소스 코드를 GitHub에서 볼 수 있습니다.",
+        "th": "ฟรีทั้งหมดและเป็นโอเพนซอร์ส ดูซอร์สโค้ดทั้งหมดได้บน GitHub",
+        "id": "Sepenuhnya gratis dan sumber terbuka. Seluruh kode sumbernya ada di GitHub.",
+        "fr": "Entièrement gratuit et open source. Tout le code source est sur GitHub.",
+        "de": "Komplett kostenlos und Open Source. Der gesamte Quellcode liegt auf GitHub.",
+        "es": "Totalmente gratis y de código abierto. Todo el código está en GitHub.",
+        "pt": "Totalmente gratuito e de código aberto. Todo o código está no GitHub.",
+        "ru": "Полностью бесплатный и с открытым кодом. Весь исходный код на GitHub."
+      }
+    },
+    {
+      "q": {
+        "vi": "Đăng nhập bằng N0Launcher có an toàn không?",
+        "en": "Is signing in through N0Launcher safe?",
+        "zh": "用 N0Launcher 登录安全吗？",
+        "ja": "N0Launcherでのログインは安全ですか？",
+        "ko": "N0Launcher로 로그인해도 안전한가요?",
+        "th": "เข้าสู่ระบบผ่าน N0Launcher ปลอดภัยไหม",
+        "id": "Apakah masuk lewat N0Launcher aman?",
+        "fr": "La connexion via N0Launcher est-elle sûre ?",
+        "de": "Ist die Anmeldung über N0Launcher sicher?",
+        "es": "¿Es seguro iniciar sesión con N0Launcher?",
+        "pt": "É seguro fazer login pelo N0Launcher?",
+        "ru": "Безопасно ли входить через N0Launcher?"
+      },
+      "a": {
+        "vi": "Có. Token đăng nhập được mã hoá bằng safeStorage của hệ điều hành và chỉ giao tiếp trực tiếp với máy chủ Microsoft / Ely.by / Mojang, không đi qua máy chủ trung gian nào khác.",
+        "en": "Yes. Login tokens are encrypted with the OS-level safeStorage API and only talk directly to Microsoft / Ely.by / Mojang servers — no third-party server in between.",
+        "zh": "安全。登录令牌使用操作系统的 safeStorage 加密，只与 Microsoft / Ely.by / Mojang 服务器直接通信，不经过任何第三方服务器。",
+        "ja": "はい。ログイントークンはOSのsafeStorageで暗号化され、Microsoft / Ely.by / Mojangのサーバーとだけ直接通信します。第三者のサーバーは経由しません。",
+        "ko": "네. 로그인 토큰은 운영체제의 safeStorage로 암호화되며 Microsoft / Ely.by / Mojang 서버와만 직접 통신합니다. 중간에 제3자 서버가 없습니다.",
+        "th": "ปลอดภัย โทเค็นถูกเข้ารหัสด้วย safeStorage ของระบบปฏิบัติการ และสื่อสารตรงกับเซิร์ฟเวอร์ Microsoft / Ely.by / Mojang เท่านั้น ไม่ผ่านเซิร์ฟเวอร์ของบุคคลที่สาม",
+        "id": "Ya. Token masuk dienkripsi dengan safeStorage sistem operasi dan hanya berkomunikasi langsung dengan server Microsoft / Ely.by / Mojang, tanpa server pihak ketiga.",
+        "fr": "Oui. Les jetons sont chiffrés avec safeStorage et ne communiquent qu’avec les serveurs Microsoft / Ely.by / Mojang, sans serveur intermédiaire.",
+        "de": "Ja. Tokens werden mit safeStorage verschlüsselt und gehen nur direkt an Microsoft / Ely.by / Mojang, ohne Server dazwischen.",
+        "es": "Sí. Los tokens se cifran con safeStorage y solo se comunican con los servidores de Microsoft / Ely.by / Mojang, sin intermediarios.",
+        "pt": "Sim. Os tokens são criptografados com safeStorage e falam apenas com os servidores Microsoft / Ely.by / Mojang, sem intermediários.",
+        "ru": "Да. Токены шифруются через safeStorage и передаются только напрямую серверам Microsoft / Ely.by / Mojang."
+      }
+    },
+    {
+      "q": {
+        "vi": "N0Launcher có hỗ trợ cài mod không?",
+        "en": "Does N0Launcher support mods?",
+        "zh": "N0Launcher 支持模组吗？",
+        "ja": "Modに対応していますか？",
+        "ko": "모드를 지원하나요?",
+        "th": "N0Launcher รองรับม็อดไหม",
+        "id": "Apakah N0Launcher mendukung mod?",
+        "fr": "N0Launcher prend-il en charge les mods ?",
+        "de": "Unterstützt N0Launcher Mods?",
+        "es": "¿N0Launcher admite mods?",
+        "pt": "O N0Launcher suporta mods?",
+        "ru": "Поддерживает ли N0Launcher моды?"
+      },
+      "a": {
+        "vi": "Có. N0Launcher hỗ trợ cài đặt Forge, NeoForge và Fabric ngay trong app, kèm quản lý mod và resource pack theo từng cấu hình.",
+        "en": "Yes. N0Launcher can install Forge, NeoForge and Fabric right inside the app, plus manage mods and resource packs per profile.",
+        "zh": "支持。可直接在应用内安装 Forge、NeoForge 和 Fabric，并按配置管理模组和资源包。",
+        "ja": "はい。アプリ内でForge、NeoForge、Fabricをインストールでき、構成ごとにModとリソースパックを管理できます。",
+        "ko": "네. 앱에서 Forge, NeoForge, Fabric을 설치하고 구성별로 모드와 리소스 팩을 관리할 수 있습니다.",
+        "th": "รองรับ ติดตั้ง Forge, NeoForge และ Fabric ได้ในแอป พร้อมจัดการม็อดและรีซอร์สแพ็กแยกตามโปรไฟล์",
+        "id": "Ya. Forge, NeoForge dan Fabric bisa dipasang di dalam aplikasi, dengan pengelolaan mod dan resource pack per profil.",
+        "fr": "Oui. Il installe Forge, NeoForge et Fabric et gère mods et packs de ressources par profil.",
+        "de": "Ja. Forge, NeoForge und Fabric lassen sich in der App installieren, Mods und Pakete werden pro Profil verwaltet.",
+        "es": "Sí. Instala Forge, NeoForge y Fabric y gestiona mods y paquetes por perfil.",
+        "pt": "Sim. Instala Forge, NeoForge e Fabric e gerencia mods e pacotes por perfil.",
+        "ru": "Да. Forge, NeoForge и Fabric ставятся прямо в приложении, моды и паки управляются по профилям."
+      }
+    },
+    {
+      "q": {
+        "vi": "Tôi có thể đổi skin ở đâu?",
+        "en": "Where can I change my skin?",
+        "zh": "在哪里更换皮肤？",
+        "ja": "スキンはどこで変更できますか？",
+        "ko": "스킨은 어디서 바꾸나요?",
+        "th": "เปลี่ยนสกินได้ที่ไหน",
+        "id": "Di mana saya bisa mengganti skin?",
+        "fr": "Où changer de skin ?",
+        "de": "Wo ändere ich meinen Skin?",
+        "es": "¿Dónde cambio mi skin?",
+        "pt": "Onde troco minha skin?",
+        "ru": "Где сменить скин?"
+      },
+      "a": {
+        "vi": "Tài khoản Microsoft có thể upload skin trực tiếp trong launcher. Tài khoản Ely.by hiện đổi skin tại ely.by/skins rồi khởi động lại launcher.",
+        "en": "Microsoft accounts can upload a skin directly in the launcher. Ely.by accounts currently change their skin at ely.by/skins, then restart the launcher.",
+        "zh": "Microsoft 账号可直接在启动器中上传皮肤。Ely.by 账号目前需在 ely.by/skins 更换，然后重启启动器。",
+        "ja": "Microsoftアカウントはランチャー内で直接アップロードできます。Ely.byアカウントはely.by/skinsで変更してからランチャーを再起動してください。",
+        "ko": "Microsoft 계정은 런처에서 바로 업로드할 수 있습니다. Ely.by 계정은 ely.by/skins에서 바꾼 뒤 런처를 다시 시작하세요.",
+        "th": "บัญชี Microsoft อัปโหลดได้ในลันเชอร์ ส่วนบัญชี Ely.by ให้เปลี่ยนที่ ely.by/skins แล้วเปิดลันเชอร์ใหม่",
+        "id": "Akun Microsoft bisa mengunggah skin di launcher. Akun Ely.by saat ini mengganti skin di ely.by/skins lalu memulai ulang launcher.",
+        "fr": "Les comptes Microsoft importent un skin dans le launcher. Les comptes Ely.by le changent sur ely.by/skins puis redémarrent le launcher.",
+        "de": "Microsoft-Konten laden ihn direkt im Launcher hoch. Ely.by-Konten ändern ihn auf ely.by/skins und starten den Launcher neu.",
+        "es": "Las cuentas Microsoft la suben en el launcher. Las de Ely.by la cambian en ely.by/skins y reinician el launcher.",
+        "pt": "Contas Microsoft enviam a skin no launcher. Contas Ely.by trocam em ely.by/skins e reiniciam o launcher.",
+        "ru": "Аккаунты Microsoft загружают скин в лаунчере. Аккаунты Ely.by меняют его на ely.by/skins и перезапускают лаунчер."
+      }
+    },
+    {
+      "q": {
+        "vi": "N0Launcher có cài được modpack không?",
+        "en": "Can N0Launcher install modpacks?",
+        "zh": "N0Launcher 能安装整合包吗？",
+        "ja": "Modパックは導入できますか？",
+        "ko": "모드팩을 설치할 수 있나요?",
+        "th": "N0Launcher ติดตั้งม็อดแพ็กได้ไหม",
+        "id": "Apakah N0Launcher bisa memasang modpack?",
+        "fr": "N0Launcher installe-t-il les modpacks ?",
+        "de": "Kann N0Launcher Modpacks installieren?",
+        "es": "¿N0Launcher instala modpacks?",
+        "pt": "O N0Launcher instala modpacks?",
+        "ru": "Умеет ли N0Launcher устанавливать сборки модов?"
+      },
+      "a": {
+        "vi": "Có. Bạn duyệt Modrinth ngay trong launcher; modpack .mrpack tải về sẽ được cài thành cấu hình riêng, mod và resource pack được đưa vào đúng thư mục. Hỗ trợ modpack Fabric, Forge, NeoForge; chưa hỗ trợ Quilt.",
+        "en": "Yes. Browse Modrinth inside the launcher; a downloaded .mrpack modpack is installed as its own profile, and mods and resource packs go to the right folders. Fabric, Forge and NeoForge modpacks are supported; Quilt is not yet.",
+        "zh": "可以。在启动器内浏览 Modrinth，下载的 .mrpack 整合包会安装为独立的配置，模组和资源包会放入对应文件夹。支持 Fabric、Forge、NeoForge 整合包，暂不支持 Quilt。",
+        "ja": "はい。ランチャー内でModrinthを閲覧でき、ダウンロードした.mrpackは専用のプロファイルとして導入され、Modやリソースパックは適切なフォルダーに入ります。Fabric、Forge、NeoForgeのModパックに対応し、Quiltは未対応です。",
+        "ko": "네. 런처 안에서 Modrinth를 둘러볼 수 있고, 내려받은 .mrpack 모드팩은 별도 프로필로 설치되며 모드와 리소스 팩은 알맞은 폴더에 저장됩니다. Fabric, Forge, NeoForge 모드팩을 지원하며 Quilt는 아직 지원하지 않습니다.",
+        "th": "ได้ เลือกดู Modrinth ได้ในลันเชอร์ ม็อดแพ็ก .mrpack ที่ดาวน์โหลดจะถูกติดตั้งเป็นโปรไฟล์แยก ส่วนม็อดและรีซอร์สแพ็กจะอยู่ในโฟลเดอร์ที่ถูกต้อง รองรับม็อดแพ็ก Fabric, Forge, NeoForge และยังไม่รองรับ Quilt",
+        "id": "Bisa. Jelajahi Modrinth di dalam launcher; modpack .mrpack yang diunduh dipasang sebagai profil tersendiri, sedangkan mod dan resource pack masuk ke folder yang sesuai. Modpack Fabric, Forge, dan NeoForge didukung; Quilt belum.",
+        "fr": "Oui. Parcourez Modrinth dans le launcher ; un modpack .mrpack téléchargé est installé dans son propre profil, et les mods et packs de ressources vont dans les bons dossiers. Les modpacks Fabric, Forge et NeoForge sont pris en charge, pas encore Quilt.",
+        "de": "Ja. Modrinth lässt sich im Launcher durchsuchen; ein heruntergeladenes .mrpack-Modpack wird als eigenes Profil installiert, Mods und Ressourcenpakete landen im richtigen Ordner. Unterstützt werden Fabric-, Forge- und NeoForge-Modpacks, Quilt noch nicht.",
+        "es": "Sí. Explora Modrinth dentro del launcher; un modpack .mrpack descargado se instala en su propio perfil, y los mods y paquetes de recursos van a las carpetas correctas. Admite modpacks de Fabric, Forge y NeoForge; Quilt todavía no.",
+        "pt": "Sim. Navegue no Modrinth dentro do launcher; um modpack .mrpack baixado é instalado em um perfil próprio, e mods e pacotes de recursos vão para as pastas certas. Há suporte a modpacks Fabric, Forge e NeoForge; Quilt ainda não.",
+        "ru": "Да. Modrinth можно просматривать прямо в лаунчере; скачанная сборка .mrpack устанавливается в отдельный профиль, а моды и ресурс-паки попадают в нужные папки. Поддерживаются сборки Fabric, Forge и NeoForge; Quilt пока нет."
+      }
+    },
+    {
+      "q": {
+        "vi": "N0Launcher chạy trên hệ điều hành nào?",
+        "en": "Which operating systems does it run on?",
+        "zh": "支持哪些操作系统？",
+        "ja": "対応OSは何ですか？",
+        "ko": "어떤 운영체제를 지원하나요?",
+        "th": "ใช้กับระบบปฏิบัติการใดได้บ้าง",
+        "id": "Sistem operasi apa yang didukung?",
+        "fr": "Sur quels systèmes fonctionne-t-il ?",
+        "de": "Auf welchen Betriebssystemen läuft er?",
+        "es": "¿En qué sistemas operativos funciona?",
+        "pt": "Em quais sistemas operacionais funciona?",
+        "ru": "На каких системах он работает?"
+      },
+      "a": {
+        "vi": "Windows (bộ cài .exe) và Linux (AppImage, .deb). Hiện chưa có bản phát hành cho macOS.",
+        "en": "Windows (.exe installer) and Linux (AppImage, .deb). There is no macOS release yet.",
+        "zh": "Windows（.exe 安装包）和 Linux（AppImage、.deb）。目前尚未发布 macOS 版本。",
+        "ja": "Windows（.exeインストーラー）とLinux（AppImage、.deb）です。macOS版はまだ公開していません。",
+        "ko": "Windows(.exe 설치 파일)와 Linux(AppImage, .deb)입니다. macOS용은 아직 출시되지 않았습니다.",
+        "th": "Windows (ตัวติดตั้ง .exe) และ Linux (AppImage, .deb) ขณะนี้ยังไม่มีเวอร์ชันสำหรับ macOS",
+        "id": "Windows (pemasang .exe) dan Linux (AppImage, .deb). Belum ada rilis untuk macOS.",
+        "fr": "Windows (installateur .exe) et Linux (AppImage, .deb). Il n'existe pas encore de version macOS.",
+        "de": "Windows (.exe-Installer) und Linux (AppImage, .deb). Für macOS gibt es noch keine Version.",
+        "es": "Windows (instalador .exe) y Linux (AppImage, .deb). Aún no hay versión para macOS.",
+        "pt": "Windows (instalador .exe) e Linux (AppImage, .deb). Ainda não há versão para macOS.",
+        "ru": "Windows (установщик .exe) и Linux (AppImage, .deb). Версии для macOS пока нет."
+      }
+    },
+    {
+      "q": {
+        "vi": "Chơi được những phiên bản Minecraft nào?",
+        "en": "Which Minecraft versions can I play?",
+        "zh": "可以玩哪些 Minecraft 版本？",
+        "ja": "どのMinecraftバージョンで遊べますか？",
+        "ko": "어떤 마인크래프트 버전을 플레이할 수 있나요?",
+        "th": "เล่น Minecraft เวอร์ชันใดได้บ้าง",
+        "id": "Versi Minecraft apa saja yang bisa dimainkan?",
+        "fr": "Quelles versions de Minecraft sont jouables ?",
+        "de": "Welche Minecraft-Versionen kann ich spielen?",
+        "es": "¿Qué versiones de Minecraft puedo jugar?",
+        "pt": "Quais versões do Minecraft posso jogar?",
+        "ru": "Какие версии Minecraft доступны?"
+      },
+      "a": {
+        "vi": "Các bản chính thức và snapshot trong danh sách của Mojang. Forge, NeoForge và Fabric dùng được với những phiên bản mà từng loader hỗ trợ.",
+        "en": "Releases and snapshots from Mojang's version list. Forge, NeoForge and Fabric work with the versions each loader supports.",
+        "zh": "Mojang 版本列表中的正式版和快照版。Forge、NeoForge 和 Fabric 适用于各加载器所支持的版本。",
+        "ja": "Mojangのバージョン一覧にある正式版とスナップショットです。Forge、NeoForge、Fabricは各ローダーが対応するバージョンで使えます。",
+        "ko": "Mojang 버전 목록의 정식 버전과 스냅샷입니다. Forge, NeoForge, Fabric은 각 로더가 지원하는 버전에서 사용할 수 있습니다.",
+        "th": "เวอร์ชันหลักและสแนปช็อตตามรายการของ Mojang ส่วน Forge, NeoForge และ Fabric ใช้ได้กับเวอร์ชันที่ตัวโหลดนั้นรองรับ",
+        "id": "Versi rilis dan snapshot dari daftar versi Mojang. Forge, NeoForge, dan Fabric berjalan pada versi yang didukung masing-masing loader.",
+        "fr": "Les versions officielles et les snapshots de la liste de Mojang. Forge, NeoForge et Fabric fonctionnent avec les versions prises en charge par chaque loader.",
+        "de": "Releases und Snapshots aus Mojangs Versionsliste. Forge, NeoForge und Fabric funktionieren mit den Versionen, die der jeweilige Loader unterstützt.",
+        "es": "Las versiones oficiales y snapshots de la lista de Mojang. Forge, NeoForge y Fabric funcionan con las versiones que admite cada loader.",
+        "pt": "Versões oficiais e snapshots da lista da Mojang. Forge, NeoForge e Fabric funcionam nas versões que cada loader suporta.",
+        "ru": "Релизы и снапшоты из списка версий Mojang. Forge, NeoForge и Fabric работают с теми версиями, которые поддерживает каждый загрузчик."
+      }
+    }
+  ],
+  "text": {
+    "nav.skip": {
+      "vi": "Bỏ qua đến nội dung",
+      "en": "Skip to content",
+      "zh": "跳到正文",
+      "ja": "本文へスキップ",
+      "ko": "본문으로 건너뛰기",
+      "th": "ข้ามไปยังเนื้อหา",
+      "id": "Lompat ke konten",
+      "fr": "Aller au contenu",
+      "de": "Zum Inhalt springen",
+      "es": "Saltar al contenido",
+      "pt": "Pular para o conteúdo",
+      "ru": "Перейти к содержимому"
+    },
+    "nav.label": {
+      "vi": "Điều hướng chính",
+      "en": "Main navigation",
+      "zh": "主导航",
+      "ja": "メインナビゲーション",
+      "ko": "주 메뉴",
+      "th": "เมนูหลัก",
+      "id": "Navigasi utama",
+      "fr": "Navigation principale",
+      "de": "Hauptnavigation",
+      "es": "Navegación principal",
+      "pt": "Navegação principal",
+      "ru": "Основная навигация"
+    },
+    "nav.language": {
+      "vi": "Chọn ngôn ngữ",
+      "en": "Choose language",
+      "zh": "选择语言",
+      "ja": "言語を選択",
+      "ko": "언어 선택",
+      "th": "เลือกภาษา",
+      "id": "Pilih bahasa",
+      "fr": "Choisir la langue",
+      "de": "Sprache wählen",
+      "es": "Elegir idioma",
+      "pt": "Escolher idioma",
+      "ru": "Выбрать язык"
+    },
+    "hero.title1": {
+      "vi": "Thế giới của bạn.",
+      "en": "Your world.",
+      "zh": "你的世界。",
+      "ja": "あなたの世界。",
+      "ko": "당신의 세계.",
+      "th": "โลกของคุณ",
+      "id": "Duniamu.",
+      "fr": "Votre monde.",
+      "de": "Deine Welt.",
+      "es": "Tu mundo.",
+      "pt": "Seu mundo.",
+      "ru": "Ваш мир."
+    },
+    "hero.title2": {
+      "vi": "Cách chơi của bạn.",
+      "en": "Your way to play.",
+      "zh": "你的玩法。",
+      "ja": "あなたの遊び方。",
+      "ko": "당신의 플레이 방식.",
+      "th": "เล่นในแบบของคุณ",
+      "id": "Caramu bermain.",
+      "fr": "Votre façon de jouer.",
+      "de": "Deine Art zu spielen.",
+      "es": "Tu forma de jugar.",
+      "pt": "Seu jeito de jogar.",
+      "ru": "Ваш стиль игры."
+    },
+    "stats.version": {
+      "vi": "Phiên bản mới nhất",
+      "en": "Latest version",
+      "zh": "最新版本",
+      "ja": "最新バージョン",
+      "ko": "최신 버전",
+      "th": "เวอร์ชันล่าสุด",
+      "id": "Versi terbaru",
+      "fr": "Dernière version",
+      "de": "Neueste Version",
+      "es": "Última versión",
+      "pt": "Versão mais recente",
+      "ru": "Последняя версия"
+    },
+    "stats.downloads": {
+      "vi": "Lượt tải bộ cài",
+      "en": "Installer downloads",
+      "zh": "安装包下载量",
+      "ja": "インストーラーのダウンロード数",
+      "ko": "설치 파일 다운로드",
+      "th": "ยอดดาวน์โหลดตัวติดตั้ง",
+      "id": "Unduhan installer",
+      "fr": "Téléchargements de l’installeur",
+      "de": "Installer-Downloads",
+      "es": "Descargas del instalador",
+      "pt": "Downloads do instalador",
+      "ru": "Скачиваний установщика"
+    },
+    "stats.platform": {
+      "vi": "Nền tảng",
+      "en": "Platforms",
+      "zh": "支持平台",
+      "ja": "対応プラットフォーム",
+      "ko": "지원 플랫폼",
+      "th": "แพลตฟอร์ม",
+      "id": "Platform",
+      "fr": "Plateformes",
+      "de": "Plattformen",
+      "es": "Plataformas",
+      "pt": "Plataformas",
+      "ru": "Платформы"
+    },
+    "loaders.label": {
+      "vi": "Modloader được hỗ trợ",
+      "en": "Supported mod loaders",
+      "zh": "支持的模组加载器",
+      "ja": "対応するModローダー",
+      "ko": "지원하는 모드 로더",
+      "th": "ม็อดโหลดเดอร์ที่รองรับ",
+      "id": "Mod loader yang didukung",
+      "fr": "Mod loaders pris en charge",
+      "de": "Unterstützte Mod-Loader",
+      "es": "Mod loaders compatibles",
+      "pt": "Mod loaders compatíveis",
+      "ru": "Поддерживаемые загрузчики модов"
+    },
+    "tour.eyebrow": {
+      "vi": "Giao diện",
+      "en": "Screenshots",
+      "zh": "界面截图",
+      "ja": "スクリーンショット",
+      "ko": "스크린샷",
+      "th": "ภาพหน้าจอ",
+      "id": "Tangkapan layar",
+      "fr": "Captures d’écran",
+      "de": "Screenshots",
+      "es": "Capturas de pantalla",
+      "pt": "Capturas de tela",
+      "ru": "Скриншоты"
+    },
+    "tour.title": {
+      "vi": "Xem trước qua N0Launcher",
+      "en": "Preview through N0Launcher",
+      "zh": "通过 N0Launcher 预览",
+      "ja": "N0Launcherでプレビュー",
+      "ko": "N0Launcher에서 미리보기",
+      "th": "ดูตัวอย่างผ่าน N0Launcher",
+      "id": "Pratinjau melalui N0Launcher",
+      "fr": "Aperçu via N0Launcher",
+      "de": "Vorschau über N0Launcher",
+      "es": "Vista previa a través de N0Launcher",
+      "pt": "Pré-visualização através do N0Launcher",
+      "ru": "Предварительный просмотр через N0Launcher"
+    },
+    "tour.note": {
+      "vi": "Ảnh chụp từ N0Launcher với dữ liệu minh hoạ.",
+      "en": "Screenshots of N0Launcher with sample data.",
+      "zh": "N0Launcher 实际界面（越南语），使用示例数据。",
+      "ja": "サンプルデータを使ったN0Launcherの画面（ベトナム語表示）です。",
+      "ko": "예시 데이터를 사용한 N0Launcher 화면(베트남어)입니다.",
+      "th": "ภาพหน้าจอของ N0Launcher (ภาษาเวียดนาม) โดยใช้ข้อมูลตัวอย่าง",
+      "id": "Tangkapan layar N0Launcher (bahasa Vietnam) dengan data contoh.",
+      "fr": "Captures de N0Launcher (en vietnamien) avec des données d’exemple.",
+      "de": "Screenshots von N0Launcher (vietnamesisch) mit Beispieldaten.",
+      "es": "Capturas de N0Launcher (en vietnamita) con datos de ejemplo.",
+      "pt": "Capturas do N0Launcher (em vietnamita) com dados de exemplo.",
+      "ru": "Скриншоты N0Launcher (на вьетнамском) с демонстрационными данными."
+    },
+    "tour.prev": {
+      "vi": "Ảnh trước",
+      "en": "Previous image",
+      "zh": "上一张",
+      "ja": "前の画像",
+      "ko": "이전 이미지",
+      "th": "ภาพก่อนหน้า",
+      "id": "Gambar sebelumnya",
+      "fr": "Image précédente",
+      "de": "Vorheriges Bild",
+      "es": "Imagen anterior",
+      "pt": "Imagem anterior",
+      "ru": "Предыдущее изображение"
+    },
+    "tour.next": {
+      "vi": "Ảnh sau",
+      "en": "Next image",
+      "zh": "下一张",
+      "ja": "次の画像",
+      "ko": "다음 이미지",
+      "th": "ภาพถัดไป",
+      "id": "Gambar berikutnya",
+      "fr": "Image suivante",
+      "de": "Nächstes Bild",
+      "es": "Imagen siguiente",
+      "pt": "Próxima imagem",
+      "ru": "Следующее изображение"
+    },
+    "tech.title": {
+      "vi": "Công nghệ",
+      "en": "Technology",
+      "zh": "技术",
+      "ja": "技術",
+      "ko": "기술",
+      "th": "เทคโนโลยี",
+      "id": "Teknologi",
+      "fr": "Technologie",
+      "de": "Technik",
+      "es": "Tecnología",
+      "pt": "Tecnologia",
+      "ru": "Технологии"
+    },
+    "cta.title": {
+      "vi": "Sẵn sàng vào game?",
+      "en": "Ready to play?",
+      "zh": "准备好开始游戏了吗？",
+      "ja": "遊ぶ準備はできましたか？",
+      "ko": "플레이할 준비가 되셨나요?",
+      "th": "พร้อมเล่นหรือยัง",
+      "id": "Siap bermain?",
+      "fr": "Prêt à jouer ?",
+      "de": "Bereit zu spielen?",
+      "es": "¿Listo para jugar?",
+      "pt": "Pronto para jogar?",
+      "ru": "Готовы играть?"
+    },
+    "cta.sub": {
+      "vi": "Miễn phí và mã nguồn mở.",
+      "en": "Free and open source.",
+      "zh": "免费且开源。",
+      "ja": "無料でオープンソースです。",
+      "ko": "무료 오픈 소스입니다.",
+      "th": "ฟรีและเป็นโอเพนซอร์ส",
+      "id": "Gratis dan sumber terbuka.",
+      "fr": "Gratuit et open source.",
+      "de": "Kostenlos und Open Source.",
+      "es": "Gratis y de código abierto.",
+      "pt": "Gratuito e de código aberto.",
+      "ru": "Бесплатно и с открытым кодом."
+    },
+    "meta.title": {
+      "vi": "N0Launcher - Launcher Minecraft cho Windows & Linux",
+      "en": "N0Launcher - Minecraft Launcher for Windows & Linux",
+      "zh": "N0Launcher - Windows 和 Linux 版 Minecraft 启动器",
+      "ja": "N0Launcher - Windows・Linux向けMinecraftランチャー",
+      "ko": "N0Launcher - Windows·Linux용 마인크래프트 런처",
+      "th": "N0Launcher - ลันเชอร์ Minecraft สำหรับ Windows และ Linux",
+      "id": "N0Launcher - Launcher Minecraft untuk Windows & Linux",
+      "fr": "N0Launcher - Launcher Minecraft pour Windows et Linux",
+      "de": "N0Launcher - Minecraft-Launcher für Windows & Linux",
+      "es": "N0Launcher - Launcher de Minecraft para Windows y Linux",
+      "pt": "N0Launcher - Launcher de Minecraft para Windows e Linux",
+      "ru": "N0Launcher — лаунчер Minecraft для Windows и Linux"
+    },
+    "meta.desc": {
+      "vi": "Tải N0Launcher miễn phí: launcher Minecraft Java hỗ trợ Vanilla, Forge, NeoForge, Fabric, cài mod và modpack từ Modrinth. Giao diện tiếng Việt.",
+      "en": "Download N0Launcher free: a Minecraft Java launcher with Vanilla, Forge, NeoForge and Fabric, plus mods and modpacks from Modrinth. 12 languages.",
+      "zh": "免费下载 N0Launcher：Minecraft Java 版启动器，支持原版、Forge、NeoForge、Fabric，可安装 Modrinth 模组与整合包，提供 12 种语言。",
+      "ja": "N0Launcherは無料のMinecraft Java版ランチャー。バニラ、Forge、NeoForge、Fabricに対応し、ModrinthのModやModパックも導入できます。12言語対応。",
+      "ko": "N0Launcher 무료 다운로드: 바닐라, Forge, NeoForge, Fabric을 지원하고 Modrinth 모드와 모드팩을 설치할 수 있는 마인크래프트 자바 런처. 12개 언어.",
+      "th": "ดาวน์โหลด N0Launcher ฟรี ลันเชอร์ Minecraft Java รองรับ Vanilla, Forge, NeoForge, Fabric และติดตั้งม็อดกับม็อดแพ็กจาก Modrinth ได้",
+      "id": "Unduh N0Launcher gratis: launcher Minecraft Java dengan Vanilla, Forge, NeoForge, Fabric, serta mod dan modpack dari Modrinth. 12 bahasa.",
+      "fr": "Téléchargez N0Launcher gratuitement : launcher Minecraft Java avec Vanilla, Forge, NeoForge, Fabric, mods et modpacks Modrinth. 12 langues.",
+      "de": "N0Launcher kostenlos laden: Minecraft-Java-Launcher mit Vanilla, Forge, NeoForge, Fabric sowie Mods und Modpacks von Modrinth. 12 Sprachen.",
+      "es": "Descarga N0Launcher gratis: launcher de Minecraft Java con Vanilla, Forge, NeoForge, Fabric, y mods y modpacks de Modrinth. 12 idiomas.",
+      "pt": "Baixe o N0Launcher grátis: launcher de Minecraft Java com Vanilla, Forge, NeoForge, Fabric, além de mods e modpacks do Modrinth. 12 idiomas.",
+      "ru": "Скачайте N0Launcher бесплатно: лаунчер Minecraft Java с Vanilla, Forge, NeoForge, Fabric, модами и сборками с Modrinth. 12 языков."
+    },
+    "cta.download": {
+      "vi": "Tải xuống",
+      "en": "Download",
+      "zh": "下载",
+      "ja": "ダウンロード",
+      "ko": "다운로드",
+      "th": "ดาวน์โหลด",
+      "id": "Unduh",
+      "fr": "Télécharger",
+      "de": "Herunterladen",
+      "es": "Descargar",
+      "pt": "Baixar",
+      "ru": "Скачать"
+    },
+    "cta.downloadLatest": {
+      "vi": "Tải bản mới nhất",
+      "en": "Download Latest",
+      "zh": "下载最新版",
+      "ja": "最新版をダウンロード",
+      "ko": "최신 버전 다운로드",
+      "th": "ดาวน์โหลดเวอร์ชันล่าสุด",
+      "id": "Unduh versi terbaru",
+      "fr": "Télécharger la dernière version",
+      "de": "Neueste Version laden",
+      "es": "Descargar la última versión",
+      "pt": "Baixar a versão mais recente",
+      "ru": "Скачать последнюю версию"
+    },
+    "hero.eyebrow": {
+      "vi": "Những khối vuông kì diệu =^-^=",
+      "en": "Magical little cubes =^-^=",
+      "zh": "神奇的小方块 =^-^=",
+      "ja": "ふしぎな小さなブロック =^-^=",
+      "ko": "신기한 작은 블록 =^-^=",
+      "th": "ก้อนสี่เหลี่ยมมหัศจรรย์ =^-^=",
+      "id": "Kotak-kotak kecil ajaib =^-^=",
+      "fr": "De petits cubes magiques =^-^=",
+      "de": "Magische kleine Würfel =^-^=",
+      "es": "Cubitos mágicos =^-^=",
+      "pt": "Cubinhos mágicos =^-^=",
+      "ru": "Волшебные кубики =^-^="
+    },
+    "hero.lede": {
+      "vi": "N0Launcher là launcher Minecraft Java tối giản, giao diện 12 ngôn ngữ (có tiếng Việt) — hỗ trợ Vanilla, Forge, NeoForge và Fabric, đăng nhập Microsoft, Ely.by hoặc Offline, kèm quản lý mod và resource pack ngay trong app.",
+      "en": "N0Launcher is a minimal Minecraft Java launcher in 12 languages — supporting Vanilla, Forge, NeoForge and Fabric, with Microsoft, Ely.by or Offline login, plus built-in mod and resource pack management.",
+      "zh": "N0Launcher 是一款简洁的 Minecraft Java 版启动器，支持 12 种语言，支持原版、Forge、NeoForge 和 Fabric，可使用 Microsoft、Ely.by 或离线登录，并内置模组与资源包管理。",
+      "ja": "N0Launcherは12言語対応のシンプルなMinecraft Java版ランチャーです。バニラ、Forge、NeoForge、Fabricに対応し、Microsoft・Ely.by・オフラインでログインでき、Modとリソースパックの管理機能も備えています。",
+      "ko": "N0Launcher는 12개 언어를 지원하는 간결한 마인크래프트 자바 런처입니다. 바닐라, Forge, NeoForge, Fabric을 지원하고 Microsoft, Ely.by 또는 오프라인으로 로그인하며 모드와 리소스 팩 관리 기능이 내장되어 있습니다.",
+      "th": "N0Launcher คือลันเชอร์ Minecraft Java ที่เรียบง่าย รองรับ 12 ภาษา ทั้ง Vanilla, Forge, NeoForge และ Fabric เข้าสู่ระบบด้วย Microsoft, Ely.by หรือแบบออฟไลน์ พร้อมระบบจัดการม็อดและรีซอร์สแพ็กในตัว",
+      "id": "N0Launcher adalah launcher Minecraft Java yang simpel dalam 12 bahasa — mendukung Vanilla, Forge, NeoForge, dan Fabric, login Microsoft, Ely.by, atau Offline, serta pengelolaan mod dan resource pack bawaan.",
+      "fr": "N0Launcher est un launcher Minecraft Java épuré disponible en 12 langues : Vanilla, Forge, NeoForge et Fabric, connexion Microsoft, Ely.by ou hors ligne, et gestion intégrée des mods et packs de ressources.",
+      "de": "N0Launcher ist ein schlanker Minecraft-Java-Launcher in 12 Sprachen – mit Vanilla, Forge, NeoForge und Fabric, Anmeldung per Microsoft, Ely.by oder offline und integrierter Verwaltung für Mods und Ressourcenpakete.",
+      "es": "N0Launcher es un launcher minimalista de Minecraft Java en 12 idiomas, compatible con Vanilla, Forge, NeoForge y Fabric, con inicio de sesión de Microsoft, Ely.by o sin conexión y gestión integrada de mods y paquetes de recursos.",
+      "pt": "N0Launcher é um launcher minimalista de Minecraft Java em 12 idiomas, com suporte a Vanilla, Forge, NeoForge e Fabric, login Microsoft, Ely.by ou offline e gerenciamento integrado de mods e pacotes de recursos.",
+      "ru": "N0Launcher — простой лаунчер Minecraft Java на 12 языках: Vanilla, Forge, NeoForge и Fabric, вход через Microsoft, Ely.by или офлайн, встроенное управление модами и ресурс-паками."
+    },
+    "features.eyebrow": {
+      "vi": "Bên trong launcher",
+      "en": "Inside the launcher",
+      "zh": "启动器内部",
+      "ja": "ランチャーの中身",
+      "ko": "런처 둘러보기",
+      "th": "ภายในลันเชอร์",
+      "id": "Di dalam launcher",
+      "fr": "Dans le launcher",
+      "de": "Im Launcher",
+      "es": "Dentro del launcher",
+      "pt": "Dentro do launcher",
+      "ru": "Внутри лаунчера"
+    },
+    "features.title": {
+      "vi": "Một số tính năng nổi bật của N0Launcher",
+      "en": "Some notable features of N0Launcher",
+      "zh": "N0Launcher 的一些显著功能",
+      "ja": "N0Launcherの注目すべき機能",
+      "ko": "N0Launcher의 주목할 만한 기능",
+      "th": "คุณสมบัติเด่นของ N0Launcher",
+      "id": "Beberapa fitur menarik dari N0Launcher",
+      "fr": "Quelques fonctionnalités notables de N0Launcher",
+      "de": "Einige bemerkenswerte Funktionen von N0Launcher",
+      "es": "Algunas características notables de N0Launcher",
+      "pt": "Algumas características notáveis do N0Launcher",
+      "ru": "Некоторые заметные функции N0Launcher"
+    },
+    "tech.eyebrow": {
+      "vi": "Sử dụng NodeJS - Electron với các packages!",
+      "en": "Built with Node.js & Electron and these packages!",
+      "zh": "基于 Node.js 和 Electron，使用以下软件包",
+      "ja": "Node.jsとElectron、そして次のパッケージで構築",
+      "ko": "Node.js와 Electron, 그리고 다음 패키지로 제작",
+      "th": "สร้างด้วย Node.js และ Electron พร้อมแพ็กเกจเหล่านี้",
+      "id": "Dibangun dengan Node.js & Electron dan paket berikut",
+      "fr": "Conçu avec Node.js, Electron et ces paquets",
+      "de": "Gebaut mit Node.js, Electron und diesen Paketen",
+      "es": "Creado con Node.js, Electron y estos paquetes",
+      "pt": "Feito com Node.js, Electron e estes pacotes",
+      "ru": "Создан на Node.js и Electron с этими пакетами"
+    },
+    "tech.desc": {
+      "vi": "Được tổng hợp và xây dựng trên các gói được cộng đồng tin cậy.",
+      "en": "Assembled and built on packages trusted by the community.",
+      "zh": "构建于社区信赖的软件包之上。",
+      "ja": "コミュニティに信頼されているパッケージを使っています。",
+      "ko": "커뮤니티가 신뢰하는 패키지를 기반으로 만들었습니다.",
+      "th": "พัฒนาบนแพ็กเกจที่ชุมชนไว้วางใจ",
+      "id": "Disusun dari paket yang dipercaya komunitas.",
+      "fr": "Construit sur des paquets reconnus par la communauté.",
+      "de": "Basiert auf Paketen, denen die Community vertraut.",
+      "es": "Construido sobre paquetes en los que confía la comunidad.",
+      "pt": "Construído sobre pacotes em que a comunidade confia.",
+      "ru": "Построен на пакетах, которым доверяет сообщество."
+    },
+    "faq.eyebrow": {
+      "vi": "Hỏi đáp nhanh",
+      "en": "Quick FAQ",
+      "zh": "快速问答",
+      "ja": "よくある質問",
+      "ko": "빠른 FAQ",
+      "th": "ถามตอบด่วน",
+      "id": "Tanya jawab singkat",
+      "fr": "FAQ rapide",
+      "de": "Kurze FAQ",
+      "es": "Preguntas rápidas",
+      "pt": "Perguntas rápidas",
+      "ru": "Быстрые ответы"
+    },
+    "faq.title": {
+      "vi": "Câu hỏi thắt mắt thường gặp",
+      "en": "Frequently asked questions",
+      "zh": "常见问题",
+      "ja": "よくある質問",
+      "ko": "자주 묻는 질문",
+      "th": "คำถามที่พบบ่อย",
+      "id": "Pertanyaan yang sering diajukan",
+      "fr": "Questions fréquemment posées",
+      "de": "Häufig gestellte Fragen",
+      "es": "Preguntas frecuentes",
+      "pt": "Perguntas frequentes",
+      "ru": "Часто задаваемые вопросы"
+    },
+    "footer.copyright": {
+      "vi": "Copyright © 2026 N0Launcher — Panadorado.",
+      "en": "Copyright © 2026 N0Launcher — Panadorado.",
+      "zh": "Copyright © 2026 N0Launcher — Panadorado.",
+      "ja": "Copyright © 2026 N0Launcher — Panadorado.",
+      "ko": "Copyright © 2026 N0Launcher — Panadorado.",
+      "th": "Copyright © 2026 N0Launcher — Panadorado.",
+      "id": "Copyright © 2026 N0Launcher — Panadorado.",
+      "fr": "Copyright © 2026 N0Launcher — Panadorado.",
+      "de": "Copyright © 2026 N0Launcher — Panadorado.",
+      "es": "Copyright © 2026 N0Launcher — Panadorado.",
+      "pt": "Copyright © 2026 N0Launcher — Panadorado.",
+      "ru": "Copyright © 2026 N0Launcher — Panadorado."
+    },
+    "footer.reportBug": {
+      "vi": "Báo lỗi",
+      "en": "Report a bug",
+      "zh": "报告问题",
+      "ja": "不具合を報告",
+      "ko": "버그 신고",
+      "th": "รายงานปัญหา",
+      "id": "Laporkan bug",
+      "fr": "Signaler un bug",
+      "de": "Fehler melden",
+      "es": "Informar de un error",
+      "pt": "Relatar um erro",
+      "ru": "Сообщить об ошибке"
+    },
+    "footer.disclaimer": {
+      "vi": "N0Launcher không phải sản phẩm chính thức của Mojang hay Microsoft.",
+      "en": "N0Launcher is not an official Mojang or Microsoft product.",
+      "zh": "N0Launcher 并非 Mojang 或 Microsoft 的官方产品。",
+      "ja": "N0LauncherはMojangやMicrosoftの公式製品ではありません。",
+      "ko": "N0Launcher는 Mojang 또는 Microsoft의 공식 제품이 아닙니다.",
+      "th": "N0Launcher ไม่ใช่ผลิตภัณฑ์ทางการของ Mojang หรือ Microsoft",
+      "id": "N0Launcher bukan produk resmi Mojang atau Microsoft.",
+      "fr": "N0Launcher n’est pas un produit officiel de Mojang ou Microsoft.",
+      "de": "N0Launcher ist kein offizielles Produkt von Mojang oder Microsoft.",
+      "es": "N0Launcher no es un producto oficial de Mojang ni de Microsoft.",
+      "pt": "O N0Launcher não é um produto oficial da Mojang ou da Microsoft.",
+      "ru": "N0Launcher не является официальным продуктом Mojang или Microsoft."
+    },
+    "download.checking": {
+      "vi": "Đang kiểm tra bản mới...",
+      "en": "Checking for the latest release...",
+      "zh": "正在检查最新版本…",
+      "ja": "最新版を確認中…",
+      "ko": "최신 버전 확인 중…",
+      "th": "กำลังตรวจสอบเวอร์ชันล่าสุด…",
+      "id": "Memeriksa rilis terbaru…",
+      "fr": "Recherche de la dernière version…",
+      "de": "Neueste Version wird gesucht…",
+      "es": "Buscando la última versión…",
+      "pt": "Procurando a versão mais recente…",
+      "ru": "Проверяем последнюю версию…"
+    },
+    "download.downloading": {
+      "vi": "Đang tải {version}...",
+      "en": "Downloading {version}...",
+      "zh": "正在下载 {version}…",
+      "ja": "{version} をダウンロード中…",
+      "ko": "{version} 다운로드 중…",
+      "th": "กำลังดาวน์โหลด {version}…",
+      "id": "Mengunduh {version}…",
+      "fr": "Téléchargement de {version}…",
+      "de": "{version} wird heruntergeladen…",
+      "es": "Descargando {version}…",
+      "pt": "Baixando {version}…",
+      "ru": "Скачивается {version}…"
+    },
+    "download.done": {
+      "vi": "Đã tải xong!",
+      "en": "Download complete!",
+      "zh": "下载完成！",
+      "ja": "ダウンロード完了！",
+      "ko": "다운로드 완료!",
+      "th": "ดาวน์โหลดเสร็จแล้ว",
+      "id": "Unduhan selesai!",
+      "fr": "Téléchargement terminé !",
+      "de": "Download abgeschlossen!",
+      "es": "¡Descarga completada!",
+      "pt": "Download concluído!",
+      "ru": "Загрузка завершена!"
+    },
+    "download.error": {
+      "vi": "Lỗi, mở trang Releases",
+      "en": "Something went wrong, opening Releases page",
+      "zh": "出错了，正在打开发布页面",
+      "ja": "エラーが発生しました。リリースページを開きます",
+      "ko": "문제가 발생해 릴리스 페이지를 엽니다",
+      "th": "เกิดข้อผิดพลาด กำลังเปิดหน้า Releases",
+      "id": "Terjadi kesalahan, membuka halaman Releases",
+      "fr": "Une erreur est survenue, ouverture de la page Releases",
+      "de": "Fehler, die Releases-Seite wird geöffnet",
+      "es": "Algo falló, abriendo la página de Releases",
+      "pt": "Algo deu errado, abrindo a página de Releases",
+      "ru": "Ошибка, открываем страницу Releases"
+    },
+    "cta.github": {
+      "vi": "GitHub Repository",
+      "en": "GitHub Repository",
+      "zh": "GitHub Repository",
+      "ja": "GitHub Repository",
+      "ko": "GitHub Repository",
+      "th": "GitHub Repository",
+      "id": "GitHub Repository",
+      "fr": "GitHub Repository",
+      "de": "GitHub Repository",
+      "es": "GitHub Repository",
+      "pt": "GitHub Repository",
+      "ru": "GitHub Repository"
+    }
+  }
+}

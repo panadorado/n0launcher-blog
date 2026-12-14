@@ -5,7 +5,7 @@
   var downloadsEl = document.getElementById('statDownloads');
   if (!versionEl || !downloadsEl) return;
 
-  var API = 'https://api.github.com/repos/panadorado/N0Launcher/releases?per_page=100';
+  var API = window.n0Site.api + '?per_page=100';
   var CACHE_KEY = 'n0launcher-stats';
   var CACHE_MS = 10 * 60 * 1000;
   // Chỉ đếm bộ cài, bỏ latest.yml và blockmap (launcher tự tải khi kiểm tra cập nhật).
@@ -15,7 +15,7 @@
   function render() {
     if (!stats) return;
     var locale = window.n0CurrentLang || 'vi';
-    versionEl.textContent = stats.version;
+    versionEl.textContent = stats.version.replace(/^v/i, ''); // icon tag đứng thay chữ v
     downloadsEl.textContent = stats.downloads.toLocaleString(locale);
   }
 

@@ -48,9 +48,9 @@ h1 span, h1 em { display: block; }
 h1 em { font-style: normal; color: var(--green); }
 .lead { color: #b6cbca; max-width: 34rem; font-size: 17px; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-.stats { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 26px; padding: 14px 18px; }
+.stats { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-top: 26px; padding: 14px 18px; }
 .stats dt { font-size: 12px; color: var(--muted); }
-.stats dd { font: 700 18px/1.5 var(--mono); color: var(--green); }
+.stats dd { display: flex; align-items: center; gap: 7px; font: 700 18px/1.5 var(--mono); color: var(--green); }
 
 /* Khung cửa sổ Windows */
 .window { border: 2px solid var(--edge); background: #0d1d21; box-shadow: 0 0 0 1px #41615b, 0 22px 60px rgba(0, 0, 0, 0.5); }
@@ -157,3 +157,20 @@ footer { margin-top: 56px; border-top: 1px solid var(--line); color: var(--muted
 :lang(th) h1 { line-height: 1.35; }
 :lang(ko) body { word-break: keep-all; overflow-wrap: break-word; }
 @media (max-width: 420px) { .lang-menu { right: -48px; } }
+
+/* Ẩn khung trống trong lúc chờ data/site.json */
+body.loading main,
+body.loading footer {
+  visibility: hidden;
+}
+
+/* Icon nền tảng trong khung thống kê */
+#statPlatform { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.os { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.os-icon {
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  -webkit-mask: var(--os-icon) center / contain no-repeat;
+  mask: var(--os-icon) center / contain no-repeat;
+}
